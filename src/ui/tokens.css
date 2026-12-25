@@ -1,0 +1,21 @@
+/* Tokens do Design System v1.0. Componentes usam apenas estas variáveis. */
+:root {
+  color-scheme: light;
+  --background: #fafaf8; --surface: #fff; --text-primary: #111; --text-secondary: #595959; --text-muted: #6f6f6f; --divider: #e5e5e2; --control-border: #858581;
+  --accent: #852d3a; --accent-strong: #852d3a; --on-accent: #fff; --accent-subtle: #f4e8eb; --focus: #852d3a; --scrim: rgb(0 0 0 / .45);
+  --serif: 'Newsreader Variable', Georgia, 'Times New Roman', serif; --sans: 'Inter Variable', system-ui, sans-serif;
+  --s1: .25rem; --s2: .5rem; --s3: .75rem; --s4: 1rem; --s5: 1.25rem; --s6: 1.5rem; --s8: 2rem; --s10: 2.5rem;
+  --radius-image: 2px; --radius-control: 7px; --radius-surface: 11px;
+  --wordmark: 700 2.5rem/2.625rem var(--serif); --display: 680 2.125rem/2.3125rem var(--serif); --title: 680 2.0625rem/2.3125rem var(--serif); --page: 680 2rem/2.25rem var(--serif);
+  --section: 600 1.5rem/1.8125rem var(--serif); --headline: 600 1.375rem/1.625rem var(--serif); --deck: 400 1rem/1.5rem var(--serif);
+  --ui: 500 1rem/1.375rem var(--sans); --body: 400 1rem/1.5rem var(--sans); --small: 400 .8125rem/1.25rem var(--sans); --category: 600 .75rem/1rem var(--sans); --tab: 500 .75rem/1rem var(--sans);
+  --reading: 1.1875rem; --gutter: 1.25rem; --column: 42.5rem; --touch: 2.75rem; --tabs: 3.875rem;
+}
+[data-theme='dark'] {
+  color-scheme: dark;
+  --background: #111; --surface: #1b1b1b; --text-primary: #f5f5f2; --text-secondary: #b8b8b6; --text-muted: #a0a0a0; --divider: #383838; --control-border: #767676;
+  --accent: #dca2ad; --accent-strong: #dca2ad; --on-accent: #111; --accent-subtle: #35262a; --focus: #dca2ad; --scrim: rgb(0 0 0 / .65);
+}
+[data-text='large'] { --reading: 1.3125rem; }
+[data-text='larger'] { --reading: 1.4375rem; }
+@media (max-width: 22.4rem) { :root { --gutter: 1rem; } }

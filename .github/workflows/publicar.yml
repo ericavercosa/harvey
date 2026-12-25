@@ -1,0 +1,34 @@
+name: Publicar Harvey
+on:
+  push: { branches: [main] }
+  schedule: [{ cron: '17 9 * * *' }] # 6h17 em Brasília; o GitHub pode atrasar
+  workflow_dispatch:
+permissions: { contents: write, pages: write, id-token: write }
+concurrency: { group: publicar, cancel-in-progress: false }
+jobs:
+  publicar:
+    runs-on: ubuntu-latest # runner padrão: gratuito em repositório público
+    timeout-minutes: 10
+    environment: { name: github-pages, url: '${{ steps.pages.outputs.page_url }}' }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - name: Coletar o Radar (uma falha mantém o anterior)
+        run: npm run radar
+        continue-on-error: true
+      - run: npm run build
+      - run: npm test
+      - name: Guardar o Radar do dia
+        if: github.event_name != 'push'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add public/radar/radar.json
+          git diff --cached --quiet || (git commit -m 'Radar do dia' && git pull --rebase --autostash && git push)
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with: { path: dist }
+      - id: pages
+        uses: actions/deploy-pages@v5

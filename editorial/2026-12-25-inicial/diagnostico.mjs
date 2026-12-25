@@ -1,0 +1,20 @@
+// 15 perguntas. Cada uma se apoia nas fontes do artigo indicado em articleId.
+const q = (id, categoryId, articleId, prompt, options, correctOption, explanation) => ({ id, categoryId, articleId, prompt, options, correctOption, explanation })
+
+export default [
+  q('d-historia', 'historia', 'muro-de-berlim', 'Em que ano caiu o Muro de Berlim?', ['1961', '1979', '1989', '1991'], 2, 'A fronteira foi aberta em 9 de novembro de 1989.'),
+  q('d-historia-2', 'historia', 'corte-1808', 'O que levou a corte portuguesa a se mudar para o Brasil?', ['A descoberta de ouro', 'A invasão francesa de Portugal', 'Um terremoto em Lisboa', 'A independência do Brasil'], 1, 'A partida ocorreu em 1807, às vésperas da entrada das tropas de Napoleão em Lisboa.'),
+  q('d-geopolitica', 'geopolitica', 'poder-de-veto', 'Qual destes países tem poder de veto no Conselho de Segurança da ONU?', ['Alemanha', 'Brasil', 'Japão', 'França'], 3, 'China, França, Rússia, Reino Unido e Estados Unidos são os cinco membros permanentes.'),
+  q('d-economia', 'economia', 'plano-real', 'O que era a URV, criada em 1994?', ['Um imposto', 'Uma referência estável de valor', 'Um banco público', 'Um tipo de poupança'], 1, 'A Unidade Real de Valor expressava preços antes de o real virar moeda.'),
+  q('d-economia-2', 'economia', 'selic-dezembro-2026', 'Quem define a taxa Selic?', ['O Congresso Nacional', 'O Ministério da Fazenda', 'O Copom, do Banco Central', 'Os bancos privados'], 2, 'O Comitê de Política Monetária decide a taxa em reuniões periódicas.'),
+  q('d-literatura', 'literatura', 'bras-cubas', 'O que há de incomum no narrador de “Memórias Póstumas de Brás Cubas”?', ['É uma criança', 'É um animal', 'Já está morto', 'Não tem nome'], 2, 'Brás Cubas escreve suas memórias depois de morrer.'),
+  q('d-esportes', 'esportes', 'maratona-42km', 'Qual é a distância oficial da maratona?', ['40 km', '42,195 km', '45 km', '50 km'], 1, 'A medida vem do percurso de Londres, em 1908, e virou padrão em 1921.'),
+  q('d-musica', 'musica', 'chega-de-saudade', 'Que gravação de 1958 é apontada como marco inicial da bossa nova?', ['“Garota de Ipanema”', '“Aquarela do Brasil”', '“Chega de Saudade”', '“Asa Branca”'], 2, 'A versão de João Gilberto foi gravada em 10 de julho de 1958.'),
+  q('d-ciencia', 'ciencia', 'repeticao-espacada', 'O que tende a fixar mais um conteúdo a longo prazo?', ['Estudar tudo na véspera', 'Distribuir o estudo no tempo', 'Grifar o texto', 'Reler várias vezes seguidas'], 1, 'A prática distribuída é uma das técnicas mais bem avaliadas pela pesquisa.'),
+  q('d-psicologia', 'psicologia', 'rapido-e-devagar', 'O que é aversão à perda?', ['Medo de se perder', 'Sentir mais a perda do que um ganho igual', 'Esquecer coisas com facilidade', 'Evitar qualquer decisão'], 1, 'Perder costuma pesar mais do que ganhar o mesmo valor.'),
+  q('d-geografia', 'geografia', 'rios-voadores', 'O que são os rios voadores?', ['Quedas-d’água muito altas', 'Correntes de ar com vapor de água', 'Rios subterrâneos', 'Nuvens de poeira do Saara'], 1, 'Eles levam umidade da Amazônia a outras regiões da América do Sul.'),
+  q('d-arte', 'arte-cultura', 'semana-de-22', 'Onde aconteceu a Semana de Arte Moderna de 1922?', ['Rio de Janeiro', 'Salvador', 'Recife', 'São Paulo'], 3, 'Foi no Teatro Municipal de São Paulo.'),
+  q('d-comunicacao', 'comunicacao', 'como-chegar-ao-sim', 'Em negociação, o que é o “interesse” de alguém?', ['O preço pedido', 'O motivo por trás do pedido', 'O prazo final', 'O juro cobrado'], 1, 'A posição é o que se pede; o interesse é a necessidade por trás.'),
+  q('d-gastronomia', 'gastronomia', 'terroir', 'O que a palavra “terroir” descreve?', ['Um tipo de uva', 'Uma técnica de corte', 'A influência do lugar em um produto', 'Uma taça de vinho'], 2, 'Reúne solo, clima, relevo e práticas de cultivo.'),
+  q('d-filosofia', 'filosofia', 'epicteto-controle', 'Para o estoico Epicteto, o que está sob nosso controle?', ['A opinião dos outros', 'Os acontecimentos', 'Nossos julgamentos e escolhas', 'A nossa reputação'], 2, 'Ele separa nossas escolhas dos fatos externos.'),
+]

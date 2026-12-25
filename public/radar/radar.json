@@ -1,0 +1,396 @@
+{
+ "schemaVersion": 1,
+ "generatedAt": "2026-12-25T13:20:39.164Z",
+ "items": [
+  {
+   "id": "61e51d83080c9d7b",
+   "title": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-25T00:25:00.000Z",
+   "alsoIn": []
+  },
+  {
+   "id": "d5eb4b800b5133c1",
+   "title": "Isolamento entre o mar e a floresta: o laboratório natural da Restinga da Marambaia",
+   "url": "https://theconversation.com/isolamento-entre-o-mar-e-a-floresta-o-laboratorio-natural-da-restinga-da-marambaia-298552",
+   "source": "The Conversation Brasil",
+   "publishedAt": "2026-12-24T22:20:41.000Z",
+   "categoryId": "ciencia",
+   "alsoIn": []
+  },
+  {
+   "id": "5ea63197cd06b727",
+   "title": "Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/voos-cancelados-causam-impacto-no-aeroporto-internacional-de-guarulhos",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-24T21:05:00.000Z",
+   "alsoIn": []
+  },
+  {
+   "id": "12c9a1121c37b6ec",
+   "title": "Cidade de São Paulo registra a maior temperatura do ano: 36,9ᵒC",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-registra-maior-temperatura-do-ano-369c",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-24T20:57:00.000Z",
+   "alsoIn": []
+  },
+  {
+   "id": "53197ad19ccc04bb",
+   "title": "PGR pede que Fachin reassuma relatoria do caso Master",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-pede-que-fachin-reassuma-relatoria-do-caso-master",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-24T20:50:00.000Z",
+   "alsoIn": []
+  },
+  {
+   "id": "285a347b67fabfe8",
+   "title": "Governo divulga datas de pagamento do Bolsa Família 2027; confira",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-24T20:38:00.000Z",
+   "categoryId": "economia",
+   "alsoIn": []
+  },
+  {
+   "id": "77e1f830ac728a98",
+   "title": "Mais 57 condenados pelos atos golpistas têm pena reduzida",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mais-57-condenados-pelos-atos-golpistas-tem-pena-reduzida",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-24T20:32:00.000Z",
+   "alsoIn": []
+  },
+  {
+   "id": "c4e206ef1afcf07e",
+   "title": "Plataforma P-79 atinge topo de produção diária de 180 mil barris",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-p-79-atinge-topo-de-producao-180-mil-barris",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-24T20:17:00.000Z",
+   "categoryId": "economia",
+   "alsoIn": []
+  },
+  {
+   "id": "8a456ef7c69b52d5",
+   "title": "Santarém volta a registrar fumaça e baixa qualidade do ar",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/santarem-volta-registrar-muita-fumaca-e-baixa-qualidade-do-ar",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-24T20:00:00.000Z",
+   "alsoIn": []
+  },
+  {
+   "id": "e10fbfceabd86740",
+   "title": "Barcos da Previdência fazem mais de 58 mil atendimentos em 2026",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/barcos-da-previdencia-fazem-mais-de-58-mil-atendimentos-em-2026",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-24T17:28:00.000Z",
+   "categoryId": "economia",
+   "alsoIn": []
+  },
+  {
+   "id": "63022fcdb16a429d",
+   "title": "Governo brasileiro repudia declarações dos EUA contra Cuba",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/governo-brasileiro-repudia-declaracoes-dos-eua-contra-cuba",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-24T15:17:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "f8db8b2253d284ef",
+   "title": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-24T15:06:00.000Z",
+   "categoryId": "economia",
+   "alsoIn": []
+  },
+  {
+   "id": "b0901edd2fdd9953",
+   "title": "TV Brasil e Rádio Nacional exibem especial de Natal de Teresa Cristina",
+   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-e-radio-nacional-exibem-especial-de-natal-de-teresa-cristina",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-24T12:30:00.000Z",
+   "categoryId": "arte-cultura",
+   "alsoIn": []
+  },
+  {
+   "id": "4c86a3e3f051990b",
+   "title": "Natal: saiba como diferentes religiões celebram o nascimento de Cristo",
+   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/natal-saiba-como-diferentes-religioes-celebram-o-nascimento-de-cristo",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-24T12:15:00.000Z",
+   "categoryId": "arte-cultura",
+   "alsoIn": []
+  },
+  {
+   "id": "742b0693b70fef1e",
+   "title": "ONU marca Dia Internacional contra o Crime Cibernético",
+   "url": "https://news.un.org/feed/view/pt/story/2026/12/1855246",
+   "source": "ONU News",
+   "publishedAt": "2026-12-24T12:00:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "cef1ba6c10f4a7d9",
+   "title": "Quênia informa estar há mais de 40 dias sem qualquer caso de ebola",
+   "url": "https://news.un.org/feed/view/pt/story/2026/12/1855243",
+   "source": "ONU News",
+   "publishedAt": "2026-12-24T12:00:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "fc23dcadbe17e0d7",
+   "title": "Missão de Apuração sobre Irã alerta para aumento da repressão",
+   "url": "https://news.un.org/feed/view/pt/story/2026/12/1855237",
+   "source": "ONU News",
+   "publishedAt": "2026-12-24T12:00:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "304d850eca6f20f1",
+   "title": "Recordar TV especial de Natal celebra Clara Nunes na TV Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/recordar-tv-especial-de-natal-celebra-clara-nunes-na-tv-brasil",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-24T11:40:00.000Z",
+   "categoryId": "arte-cultura",
+   "alsoIn": []
+  },
+  {
+   "id": "5c93d6609c5137e8",
+   "title": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-24T00:56:00.000Z",
+   "categoryId": "economia",
+   "alsoIn": []
+  },
+  {
+   "id": "30bdfae1a13446bd",
+   "title": "Dólar cai para R$ 5,64 após confirmação de equipe econômica",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-23T23:13:00.000Z",
+   "categoryId": "economia",
+   "alsoIn": []
+  },
+  {
+   "id": "4847529f87751553",
+   "title": "Comissão aprova criação de sistema nacional para mapear violência contra mulheres com deficiência",
+   "url": "https://www.camara.leg.br/noticias/1332465-comissao-aprova-criacao-de-sistema-nacional-para-mapear-violencia-contra-mulheres-com-deficiencia",
+   "source": "Agência Câmara",
+   "publishedAt": "2026-12-23T20:22:00.000Z",
+   "categoryId": "politica-sociedade",
+   "alsoIn": []
+  },
+  {
+   "id": "9835a3627da750d3",
+   "title": "Radialista Mara Régia entra para galeria do Museu da Imagem e do Som",
+   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/radialista-mara-regia-entra-para-galeria-do-museu-da-imagem-e-do-som",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-23T19:33:00.000Z",
+   "categoryId": "arte-cultura",
+   "alsoIn": []
+  },
+  {
+   "id": "d0ba701ed2462418",
+   "title": "Botafogo anuncia Paulo Pezzolano como técnico na campanha da Série B",
+   "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/botafogo-anuncia-paulo-pezzolano-como-tecnico-na-campanha-da-serie-b",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-23T19:07:00.000Z",
+   "categoryId": "esportes",
+   "alsoIn": []
+  },
+  {
+   "id": "4a21f1dedb6e2f08",
+   "title": "Comissão aprova projeto que estende benefício tributário de áreas de livre comércio a todos os estados do Norte",
+   "url": "https://www.camara.leg.br/noticias/1332441-comissao-aprova-projeto-que-estende-beneficio-tributario-de-areas-de-livre-comercio-a-todos-os-estados-do-norte",
+   "source": "Agência Câmara",
+   "publishedAt": "2026-12-23T18:31:00.000Z",
+   "categoryId": "politica-sociedade",
+   "alsoIn": []
+  },
+  {
+   "id": "b24d36b69b15e713",
+   "title": "Projeto confirma período de auxílio-doença como tempo de contribuição para a Previdência",
+   "url": "https://www.camara.leg.br/noticias/1308172-projeto-confirma-periodo-de-auxilio-doenca-como-tempo-de-contribuicao-para-a-previdencia",
+   "source": "Agência Câmara",
+   "publishedAt": "2026-12-23T17:03:00.000Z",
+   "categoryId": "politica-sociedade",
+   "alsoIn": []
+  },
+  {
+   "id": "af201023455871e2",
+   "title": "Paraguai declara catástrofe climática em todo o país",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/paraguai-declara-catastrofe-climatica-em-todo-o-pais",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-23T14:48:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "fd7d1c0fa273dc4a",
+   "title": "Consultoria da Câmara divulga Raio X do Orçamento de 2027",
+   "url": "https://www.camara.leg.br/noticias/1332457-consultoria-da-camara-divulga-raio-x-do-orcamento-de-2027",
+   "source": "Agência Câmara",
+   "publishedAt": "2026-12-23T14:46:00.000Z",
+   "categoryId": "politica-sociedade",
+   "alsoIn": []
+  },
+  {
+   "id": "ab2a8b782f59b936",
+   "title": "Retrospectiva 2026: Câmara aprovou tributação das big techs e novas regras de concorrência no mercado digital",
+   "url": "https://www.camara.leg.br/noticias/1332208-retrospectiva-2026-camara-aprovou-tributacao-das-big-techs-e-novas-regras-de-concorrencia-no-mercado-digital",
+   "source": "Agência Câmara",
+   "publishedAt": "2026-12-23T14:00:00.000Z",
+   "categoryId": "politica-sociedade",
+   "alsoIn": []
+  },
+  {
+   "id": "9da26128b9ce416b",
+   "title": "Forças Armadas dos EUA afirmam ter atacado embarcação no Caribe",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/forcas-armadas-dos-eua-afirmam-ter-atacado-embarcacao-no-caribe",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-23T13:00:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "c1afb446d83d2733",
+   "title": "Assembleia Geral da ONU aprova Catherine Pollard como secretária-geral interina",
+   "url": "https://news.un.org/feed/view/pt/story/2026/12/1855245",
+   "source": "ONU News",
+   "publishedAt": "2026-12-23T12:00:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "9faa726ce678ec6d",
+   "title": "Guterres lembra que milhares de pessoas passarão Natal em países em guerra",
+   "url": "https://news.un.org/feed/view/pt/story/2026/12/1855239",
+   "source": "ONU News",
+   "publishedAt": "2026-12-23T12:00:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "39a33626f3671342",
+   "title": "Português também é língua de ópera, diz tenor angolano Nelson Ebo",
+   "url": "https://news.un.org/feed/view/pt/story/2026/12/1855233",
+   "source": "ONU News",
+   "publishedAt": "2026-12-23T12:00:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "859652d2a3bed3f1",
+   "title": "Sapos que sobrevivem ao congelamento: animais de um mundo em transformação",
+   "url": "https://theconversation.com/sapos-que-sobrevivem-ao-congelamento-animais-de-um-mundo-em-transformacao-298332",
+   "source": "The Conversation Brasil",
+   "publishedAt": "2026-12-23T07:50:26.000Z",
+   "categoryId": "ciencia",
+   "alsoIn": []
+  },
+  {
+   "id": "8aa0aca7090c65f0",
+   "title": "Quilombo não é localidade: como os planos de manejo apagam as comunidades no Mosaico do Jalapão",
+   "url": "https://theconversation.com/quilombo-nao-e-localidade-como-os-planos-de-manejo-apagam-as-comunidades-no-mosaico-do-jalapao-299422",
+   "source": "The Conversation Brasil",
+   "publishedAt": "2026-12-23T07:49:00.000Z",
+   "categoryId": "ciencia",
+   "alsoIn": []
+  },
+  {
+   "id": "c35c35cba28a46b2",
+   "title": "Brasil aceita embaixador dos EUA e países fecham acordo",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-aceita-embaixador-dos-eua-e-paises-fecham-acordo",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-23T00:50:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "5cf427d23fcffd27",
+   "title": "Mostra com 80 obras de Picasso circula pelo país e chega ao Rio",
+   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/mostra-com-80-obras-de-picasso-circula-pelo-pais-e-chega-ao-rio",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-22T20:47:00.000Z",
+   "categoryId": "arte-cultura",
+   "alsoIn": []
+  },
+  {
+   "id": "7844fde4a512c240",
+   "title": "Fla e Palmeiras abrem 2027 com decisão da Supercopa Rei em Brasília",
+   "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/fla-e-palmeiras-abrem-2027-com-decisao-da-supercopa-rei-em-brasilia",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-22T20:25:00.000Z",
+   "categoryId": "esportes",
+   "alsoIn": []
+  },
+  {
+   "id": "78eb02b2692c9b31",
+   "title": "O que alimentou as tempestades e o calor extraordinários de 2026? O El Niño é apenas parte da resposta",
+   "url": "https://theconversation.com/o-que-alimentou-as-tempestades-e-o-calor-extraordinarios-de-2026-o-el-nino-e-apenas-parte-da-resposta-299593",
+   "source": "The Conversation Brasil",
+   "publishedAt": "2026-12-22T20:15:59.000Z",
+   "categoryId": "ciencia",
+   "alsoIn": []
+  },
+  {
+   "id": "5ea4b53ce46d4451",
+   "title": "Na fronteira do ‘necrocurrículo’: o impacto pedagógico do lobby do agronegócio nos livros didáticos",
+   "url": "https://theconversation.com/na-fronteira-do-necrocurriculo-o-impacto-pedagogico-do-lobby-do-agronegocio-nos-livros-didaticos-298827",
+   "source": "The Conversation Brasil",
+   "publishedAt": "2026-12-22T18:45:27.000Z",
+   "categoryId": "ciencia",
+   "alsoIn": []
+  }
+ ],
+ "trends": {
+  "date": "2026-12-24",
+  "method": "Páginas da Wikipédia em português lidas pelo menos 3 vezes mais que na média dos 7 dias anteriores. Mede curiosidade, não importância.",
+  "source": "Wikimedia, estatísticas públicas de acesso",
+  "sourceUrl": "https://pageviews.wmcloud.org/topviews/?project=pt.wikipedia.org",
+  "items": [
+   {
+    "title": "Natal",
+    "url": "https://pt.wikipedia.org/wiki/Natal",
+    "views": 7481,
+    "ratio": 5.3
+   },
+   {
+    "title": "Roberto Carlos",
+    "url": "https://pt.wikipedia.org/wiki/Roberto_Carlos",
+    "views": 7004,
+    "ratio": 7.4
+   },
+   {
+    "title": "Macaulay Culkin",
+    "url": "https://pt.wikipedia.org/wiki/Macaulay_Culkin",
+    "views": 4653,
+    "ratio": 8.3
+   },
+   {
+    "title": "Maria Bethânia",
+    "url": "https://pt.wikipedia.org/wiki/Maria_Beth%C3%A2nia",
+    "views": 2422,
+    "ratio": 8.1
+   },
+   {
+    "title": "Home Alone",
+    "url": "https://pt.wikipedia.org/wiki/Home_Alone",
+    "views": 2226,
+    "ratio": 7.4
+   },
+   {
+    "title": "Kanu",
+    "url": "https://pt.wikipedia.org/wiki/Kanu",
+    "views": 2172,
+    "ratio": 7.2
+   }
+  ]
+ },
+ "failures": []
+}
