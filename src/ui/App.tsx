@@ -29,7 +29,7 @@ export function App() {
   const [, root, id, value] = path.split('/')
   const storage = !s.storageOk && <div className="notice" role="alert"><p>O armazenamento deste aparelho não está disponível. O que você fizer agora pode ser perdido ao fechar. Verifique se há espaço livre e se a navegação não é anônima.</p></div>
   if (root === 'diagnostico') return <>{storage}<Diagnostico /></>
-  if (!s.prefs.onboardingCompleted) return <>{storage}<Onboarding /></>
+  if (!s.prefs.onboardingCompleted) return <><UpdatePrompt />{storage}<Onboarding /></>
   const screens: Record<string, React.ReactNode> = { hoje: <Hoje />, radar: <RadarScreen />, explorar: <Explorar />, revisar: <Revisar />, perfil: <Perfil />, artigo: <Artigo key={id} id={id} />, colecao: <Colecao id={id} />, colecoes: <Colecoes />, lista: <Lista key={path} kind={id} value={value} />,
     preferencias: <Preferencias />, dados: <Dados />, historico: <Historico />, aprendizado: <Aprendizado /> }
   const active = PARENT[root] ?? root

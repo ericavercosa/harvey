@@ -8,7 +8,7 @@ Aplicativo pessoal de repertório e conversa. PWA para celular, em português, s
 | Hoje, Radar, Explorar, Artigo, Revisar, Perfil | Fase A |
 | 24 artigos, 48 cartões e 15 perguntas | Conteúdo real, com fontes consultadas em 25/12/2026. Não há dados de demonstração |
 | Fotos em 21 dos 24 artigos | Wikimedia Commons, com autoria e licença na legenda. Plano Real, Toyota e Hábitos seguem sem foto |
-| Radar | Manchetes de feeds públicos e assuntos em alta na Wikipédia. Só fica diário depois de publicado |
+| Radar | Manchetes de feeds públicos e assuntos em alta na Wikipédia. Atualizado todo dia pelo GitHub |
 | Artigos semanais | O app já recebe pacotes. A tarefa que os escreve ainda precisa ser ativada |
 | Trilhas, especiais de 10 a 15 minutos | Fase B, ainda não existem |
 
@@ -25,6 +25,8 @@ npm run preview
 `npm test` roda os testes. `npm run dev` abre o modo de desenvolvimento.
 
 ## Publicar a R$ 0 (GitHub Pages)
+Publicado em https://ericavercosa.github.io/harvey/ desde 25/12/2026. Os passos abaixo servem para refazer ou copiar o projeto.
+
 Conferido em 25/12/2026 na documentação do GitHub: Pages e Actions com runner padrão são gratuitos em repositório **público**. O código e os artigos ficam públicos; seu progresso, não.
 1. Criar um repositório público e enviar esta pasta para o ramo `main`.
 2. Em Settings > Pages > Source, escolher **GitHub Actions**.
