@@ -9,7 +9,7 @@ Aplicativo pessoal de repertório e conversa. PWA para celular, em português, s
 | 24 artigos, 48 cartões e 15 perguntas | Conteúdo real, com fontes consultadas em 25/12/2026. Não há dados de demonstração |
 | Fotos em 21 dos 24 artigos | Wikimedia Commons, com autoria e licença na legenda. Plano Real, Toyota e Hábitos seguem sem foto |
 | Radar | Manchetes de feeds públicos e assuntos em alta na Wikipédia. Atualizado todo dia pelo GitHub |
-| Artigos semanais | O app já recebe pacotes. A tarefa que os escreve ainda precisa ser ativada |
+| Artigos semanais | Rotina ativa desde 25/12/2026: prepara cerca de 6 artigos por semana e só publica depois da aprovação da leitora |
 | Trilhas, especiais de 10 a 15 minutos | Fase B, ainda não existem |
 
 Limites: o acervo inicial soma menos de uma hora de leitura; com 8 atualidades, a mistura 50/50 ainda não é atingida, e o app avisa. A maioria dos artigos de história usa obras de referência, não fontes primárias; cada artigo informa isso.

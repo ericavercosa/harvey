@@ -9,6 +9,8 @@ import { packageSchema } from '../src/domain/schema.ts'
 vi.spyOn(console, 'warn').mockImplementation(() => {}); vi.spyOn(console, 'error').mockImplementation(() => {})
 const file = (p: string) => JSON.parse(readFileSync(`public/${p}`, 'utf8'))
 const pack = () => packageSchema.parse(file('content/2026-12-25-inicial.json'))
+// Total exato de artigos diferentes em todos os pacotes publicados; cresce a cada semana.
+const total = new Set((file('content/index.json').packages as { file: string }[]).flatMap((p) => packageSchema.parse(file(`content/${p.file}`)).articles.map((a) => a.id))).size
 let n = 0; let offline = false; let now = new Date(2026, 11, 25, 10)
 const net = (async (u: string) => { if (offline) throw new TypeError('rede'); return { ok: true, json: async () => file(String(u)) } }) as unknown as typeof fetch
 const make = (name = `t${n++}`, f = net) => new HarveyStore('', () => now, name, f)
@@ -16,7 +18,7 @@ const ready = async (name?: string) => { const s = make(name); await s.init(); a
 
 describe('armazenamento e sincronização', () => {
   it('carrega, persiste e reabre sem internet', async () => {
-    const s = await ready('persist'); expect(Object.keys(s.state.articles)).toHaveLength(24); await s.complete('plano-real', 'full'); await s.rate('plano-real--1', 'good')
+    const s = await ready('persist'); expect(Object.keys(s.state.articles)).toHaveLength(total); await s.complete('plano-real', 'full'); await s.rate('plano-real--1', 'good')
     offline = true; const t = make('persist'); await t.init(); await t.sync(true); offline = false
     expect(t.state.sync.status).toBe('error'); expect(t.state.sync.lastSuccessAt).toBeTruthy(); expect(t.reading('plano-real').status).toBe('completed'); expect(t.state.cardStates['plano-real--1'].dueDay).toBe('2026-12-28'); expect(t.state.reviewEvents).toHaveLength(1); expect((await t.body('terroir')).sections.length).toBeGreaterThan(0)
   })
@@ -43,7 +45,7 @@ describe('armazenamento e sincronização', () => {
   })
   it('pacote inválido não altera nada', async () => { const s = make(undefined, (async () => ({ ok: true, json: async () => ({ lixo: 1 }) })) as unknown as typeof fetch); await s.init(); await s.sync(true); expect(s.state.sync.status).toBe('error'); expect(s.state.articles).toEqual({}) })
   it('chamadas automáticas são limitadas', async () => { const f = vi.fn(net); const s = make(undefined, f as unknown as typeof fetch); await s.init(); await s.sync(); const c = f.mock.calls.length; await s.sync(); expect(f.mock.calls.length).toBe(c) })
-  it('armazenamento indisponível avisa e continua funcionando', async () => { const real = globalThis.indexedDB; Object.defineProperty(globalThis, 'indexedDB', { value: { open() { throw new Error('bloqueado') } }, configurable: true, writable: true }); const s = make(); await s.init(); expect(s.state).toMatchObject({ ready: true, storageOk: false }); await s.sync(true); expect(Object.keys(s.state.articles)).toHaveLength(24); Object.defineProperty(globalThis, 'indexedDB', { value: real, configurable: true, writable: true }) })
+  it('armazenamento indisponível avisa e continua funcionando', async () => { const real = globalThis.indexedDB; Object.defineProperty(globalThis, 'indexedDB', { value: { open() { throw new Error('bloqueado') } }, configurable: true, writable: true }); const s = make(); await s.init(); expect(s.state).toMatchObject({ ready: true, storageOk: false }); await s.sync(true); expect(Object.keys(s.state.articles)).toHaveLength(total); Object.defineProperty(globalThis, 'indexedDB', { value: real, configurable: true, writable: true }) })
 })
 describe('backup', () => {
   it('recupera progresso, coleções, cartões e histórico em outro aparelho', async () => {
