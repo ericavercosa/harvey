@@ -1,7 +1,16 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-25T13:20:39.164Z",
+ "generatedAt": "2026-12-25T14:09:42.929Z",
  "items": [
+  {
+   "id": "7846273caef9e2da",
+   "title": "Saiba regras para trocar e devolver compras de Natal em lojas",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-25T13:19:00.000Z",
+   "categoryId": "economia",
+   "alsoIn": []
+  },
   {
    "id": "61e51d83080c9d7b",
    "title": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
@@ -67,14 +76,6 @@
    "source": "Agência Brasil",
    "publishedAt": "2026-12-24T20:17:00.000Z",
    "categoryId": "economia",
-   "alsoIn": []
-  },
-  {
-   "id": "8a456ef7c69b52d5",
-   "title": "Santarém volta a registrar fumaça e baixa qualidade do ar",
-   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/santarem-volta-registrar-muita-fumaca-e-baixa-qualidade-do-ar",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-24T20:00:00.000Z",
    "alsoIn": []
   },
   {
@@ -164,15 +165,6 @@
    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro",
    "source": "Agência Brasil",
    "publishedAt": "2026-12-24T00:56:00.000Z",
-   "categoryId": "economia",
-   "alsoIn": []
-  },
-  {
-   "id": "30bdfae1a13446bd",
-   "title": "Dólar cai para R$ 5,64 após confirmação de equipe econômica",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-23T23:13:00.000Z",
    "categoryId": "economia",
    "alsoIn": []
   },
