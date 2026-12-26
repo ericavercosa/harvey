@@ -1,7 +1,82 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-25T14:09:42.929Z",
+ "generatedAt": "2026-12-26T15:41:23.975Z",
  "items": [
+  {
+   "id": "690626a14a3eaf1c",
+   "title": "Com temperatura elevada, Rio entra no quarto dia com nível de Calor 5",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/com-temperatura-elevada-rio-entra-no-quarto-dia-com-nivel-de-calor-5",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-26T14:55:00.000Z",
+   "alsoIn": []
+  },
+  {
+   "id": "e8f33da7b58821c8",
+   "title": "Casa de idosos em Porto Belo estava com alvará regular, diz prefeitura",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-idosos-em-porto-belo-estava-com-alvara-regular-diz-prefeitura",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-26T14:31:00.000Z",
+   "alsoIn": []
+  },
+  {
+   "id": "34f01e6583de723e",
+   "title": "Vizinho de casa de repouso salvou cinco idosos em Porto Belo",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vizinho-de-casa-de-repouso-conta-que-salvou-5-idosos-em-porto-belo",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-26T14:24:00.000Z",
+   "alsoIn": []
+  },
+  {
+   "id": "8fd143293da3fdf6",
+   "title": "Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC)",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-26T13:25:00.000Z",
+   "alsoIn": []
+  },
+  {
+   "id": "aa07479065736ccd",
+   "title": "Justiça manda restabelecer energia a consumidores no Rio",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/acao-manda-restabelecer-fornecimento-de-energia-consumidores-no-rio",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-26T13:02:00.000Z",
+   "alsoIn": []
+  },
+  {
+   "id": "cfd01d7e83d41002",
+   "title": "Capital paulista tem Natal mais quente desde 1943",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/capital-paulista-registra-natal-mais-quente-desde-1943",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-26T12:24:00.000Z",
+   "alsoIn": []
+  },
+  {
+   "id": "e7044c430eee959a",
+   "title": "Exposição no Rio traz a história de quilombos do Pará e do Maranhão",
+   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-no-rio-traz-historia-de-quilombos-do-para-e-do-maranhao",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-25T20:24:00.000Z",
+   "categoryId": "arte-cultura",
+   "alsoIn": []
+  },
+  {
+   "id": "193fa2d5309e9e0f",
+   "title": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-25T20:05:00.000Z",
+   "categoryId": "economia",
+   "alsoIn": []
+  },
+  {
+   "id": "c09916330ef5352c",
+   "title": "Nigéria: tumulto mata 19 após boato sobre distribuição de comida",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/nigeria-tumulto-mata-19-apos-boato-sobre-distribuicao-de-comida",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-25T15:26:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
   {
    "id": "7846273caef9e2da",
    "title": "Saiba regras para trocar e devolver compras de Natal em lojas",
@@ -9,14 +84,6 @@
    "source": "Agência Brasil",
    "publishedAt": "2026-12-25T13:19:00.000Z",
    "categoryId": "economia",
-   "alsoIn": []
-  },
-  {
-   "id": "61e51d83080c9d7b",
-   "title": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-25T00:25:00.000Z",
    "alsoIn": []
   },
   {
@@ -29,44 +96,12 @@
    "alsoIn": []
   },
   {
-   "id": "5ea63197cd06b727",
-   "title": "Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos",
-   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/voos-cancelados-causam-impacto-no-aeroporto-internacional-de-guarulhos",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-24T21:05:00.000Z",
-   "alsoIn": []
-  },
-  {
-   "id": "12c9a1121c37b6ec",
-   "title": "Cidade de São Paulo registra a maior temperatura do ano: 36,9ᵒC",
-   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-registra-maior-temperatura-do-ano-369c",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-24T20:57:00.000Z",
-   "alsoIn": []
-  },
-  {
-   "id": "53197ad19ccc04bb",
-   "title": "PGR pede que Fachin reassuma relatoria do caso Master",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-pede-que-fachin-reassuma-relatoria-do-caso-master",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-24T20:50:00.000Z",
-   "alsoIn": []
-  },
-  {
    "id": "285a347b67fabfe8",
    "title": "Governo divulga datas de pagamento do Bolsa Família 2027; confira",
    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas",
    "source": "Agência Brasil",
    "publishedAt": "2026-12-24T20:38:00.000Z",
    "categoryId": "economia",
-   "alsoIn": []
-  },
-  {
-   "id": "77e1f830ac728a98",
-   "title": "Mais 57 condenados pelos atos golpistas têm pena reduzida",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mais-57-condenados-pelos-atos-golpistas-tem-pena-reduzida",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-24T20:32:00.000Z",
    "alsoIn": []
   },
   {
@@ -160,15 +195,6 @@
    "alsoIn": []
   },
   {
-   "id": "5c93d6609c5137e8",
-   "title": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-24T00:56:00.000Z",
-   "categoryId": "economia",
-   "alsoIn": []
-  },
-  {
    "id": "4847529f87751553",
    "title": "Comissão aprova criação de sistema nacional para mapear violência contra mulheres com deficiência",
    "url": "https://www.camara.leg.br/noticias/1332465-comissao-aprova-criacao-de-sistema-nacional-para-mapear-violencia-contra-mulheres-com-deficiencia",
@@ -212,136 +238,10 @@
    "publishedAt": "2026-12-23T17:03:00.000Z",
    "categoryId": "politica-sociedade",
    "alsoIn": []
-  },
-  {
-   "id": "af201023455871e2",
-   "title": "Paraguai declara catástrofe climática em todo o país",
-   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/paraguai-declara-catastrofe-climatica-em-todo-o-pais",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-23T14:48:00.000Z",
-   "categoryId": "geopolitica",
-   "alsoIn": []
-  },
-  {
-   "id": "fd7d1c0fa273dc4a",
-   "title": "Consultoria da Câmara divulga Raio X do Orçamento de 2027",
-   "url": "https://www.camara.leg.br/noticias/1332457-consultoria-da-camara-divulga-raio-x-do-orcamento-de-2027",
-   "source": "Agência Câmara",
-   "publishedAt": "2026-12-23T14:46:00.000Z",
-   "categoryId": "politica-sociedade",
-   "alsoIn": []
-  },
-  {
-   "id": "ab2a8b782f59b936",
-   "title": "Retrospectiva 2026: Câmara aprovou tributação das big techs e novas regras de concorrência no mercado digital",
-   "url": "https://www.camara.leg.br/noticias/1332208-retrospectiva-2026-camara-aprovou-tributacao-das-big-techs-e-novas-regras-de-concorrencia-no-mercado-digital",
-   "source": "Agência Câmara",
-   "publishedAt": "2026-12-23T14:00:00.000Z",
-   "categoryId": "politica-sociedade",
-   "alsoIn": []
-  },
-  {
-   "id": "9da26128b9ce416b",
-   "title": "Forças Armadas dos EUA afirmam ter atacado embarcação no Caribe",
-   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/forcas-armadas-dos-eua-afirmam-ter-atacado-embarcacao-no-caribe",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-23T13:00:00.000Z",
-   "categoryId": "geopolitica",
-   "alsoIn": []
-  },
-  {
-   "id": "c1afb446d83d2733",
-   "title": "Assembleia Geral da ONU aprova Catherine Pollard como secretária-geral interina",
-   "url": "https://news.un.org/feed/view/pt/story/2026/12/1855245",
-   "source": "ONU News",
-   "publishedAt": "2026-12-23T12:00:00.000Z",
-   "categoryId": "geopolitica",
-   "alsoIn": []
-  },
-  {
-   "id": "9faa726ce678ec6d",
-   "title": "Guterres lembra que milhares de pessoas passarão Natal em países em guerra",
-   "url": "https://news.un.org/feed/view/pt/story/2026/12/1855239",
-   "source": "ONU News",
-   "publishedAt": "2026-12-23T12:00:00.000Z",
-   "categoryId": "geopolitica",
-   "alsoIn": []
-  },
-  {
-   "id": "39a33626f3671342",
-   "title": "Português também é língua de ópera, diz tenor angolano Nelson Ebo",
-   "url": "https://news.un.org/feed/view/pt/story/2026/12/1855233",
-   "source": "ONU News",
-   "publishedAt": "2026-12-23T12:00:00.000Z",
-   "categoryId": "geopolitica",
-   "alsoIn": []
-  },
-  {
-   "id": "859652d2a3bed3f1",
-   "title": "Sapos que sobrevivem ao congelamento: animais de um mundo em transformação",
-   "url": "https://theconversation.com/sapos-que-sobrevivem-ao-congelamento-animais-de-um-mundo-em-transformacao-298332",
-   "source": "The Conversation Brasil",
-   "publishedAt": "2026-12-23T07:50:26.000Z",
-   "categoryId": "ciencia",
-   "alsoIn": []
-  },
-  {
-   "id": "8aa0aca7090c65f0",
-   "title": "Quilombo não é localidade: como os planos de manejo apagam as comunidades no Mosaico do Jalapão",
-   "url": "https://theconversation.com/quilombo-nao-e-localidade-como-os-planos-de-manejo-apagam-as-comunidades-no-mosaico-do-jalapao-299422",
-   "source": "The Conversation Brasil",
-   "publishedAt": "2026-12-23T07:49:00.000Z",
-   "categoryId": "ciencia",
-   "alsoIn": []
-  },
-  {
-   "id": "c35c35cba28a46b2",
-   "title": "Brasil aceita embaixador dos EUA e países fecham acordo",
-   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-aceita-embaixador-dos-eua-e-paises-fecham-acordo",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-23T00:50:00.000Z",
-   "categoryId": "geopolitica",
-   "alsoIn": []
-  },
-  {
-   "id": "5cf427d23fcffd27",
-   "title": "Mostra com 80 obras de Picasso circula pelo país e chega ao Rio",
-   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/mostra-com-80-obras-de-picasso-circula-pelo-pais-e-chega-ao-rio",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-22T20:47:00.000Z",
-   "categoryId": "arte-cultura",
-   "alsoIn": []
-  },
-  {
-   "id": "7844fde4a512c240",
-   "title": "Fla e Palmeiras abrem 2027 com decisão da Supercopa Rei em Brasília",
-   "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/fla-e-palmeiras-abrem-2027-com-decisao-da-supercopa-rei-em-brasilia",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-22T20:25:00.000Z",
-   "categoryId": "esportes",
-   "alsoIn": []
-  },
-  {
-   "id": "78eb02b2692c9b31",
-   "title": "O que alimentou as tempestades e o calor extraordinários de 2026? O El Niño é apenas parte da resposta",
-   "url": "https://theconversation.com/o-que-alimentou-as-tempestades-e-o-calor-extraordinarios-de-2026-o-el-nino-e-apenas-parte-da-resposta-299593",
-   "source": "The Conversation Brasil",
-   "publishedAt": "2026-12-22T20:15:59.000Z",
-   "categoryId": "ciencia",
-   "alsoIn": []
-  },
-  {
-   "id": "5ea4b53ce46d4451",
-   "title": "Na fronteira do ‘necrocurrículo’: o impacto pedagógico do lobby do agronegócio nos livros didáticos",
-   "url": "https://theconversation.com/na-fronteira-do-necrocurriculo-o-impacto-pedagogico-do-lobby-do-agronegocio-nos-livros-didaticos-298827",
-   "source": "The Conversation Brasil",
-   "publishedAt": "2026-12-22T18:45:27.000Z",
-   "categoryId": "ciencia",
-   "alsoIn": []
   }
  ],
  "trends": {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "method": "Páginas da Wikipédia em português lidas pelo menos 3 vezes mais que na média dos 7 dias anteriores. Mede curiosidade, não importância.",
   "source": "Wikimedia, estatísticas públicas de acesso",
   "sourceUrl": "https://pageviews.wmcloud.org/topviews/?project=pt.wikipedia.org",
@@ -349,38 +249,38 @@
    {
     "title": "Natal",
     "url": "https://pt.wikipedia.org/wiki/Natal",
-    "views": 7481,
-    "ratio": 5.3
+    "views": 7862,
+    "ratio": 3.3
    },
    {
-    "title": "Roberto Carlos",
-    "url": "https://pt.wikipedia.org/wiki/Roberto_Carlos",
-    "views": 7004,
-    "ratio": 7.4
+    "title": "Roupa Nova",
+    "url": "https://pt.wikipedia.org/wiki/Roupa_Nova",
+    "views": 6360,
+    "ratio": 21.2
    },
    {
     "title": "Macaulay Culkin",
     "url": "https://pt.wikipedia.org/wiki/Macaulay_Culkin",
-    "views": 4653,
-    "ratio": 8.3
+    "views": 5723,
+    "ratio": 4.9
    },
    {
-    "title": "Maria Bethânia",
-    "url": "https://pt.wikipedia.org/wiki/Maria_Beth%C3%A2nia",
-    "views": 2422,
-    "ratio": 8.1
+    "title": "George Michael",
+    "url": "https://pt.wikipedia.org/wiki/George_Michael",
+    "views": 5184,
+    "ratio": 6.7
    },
    {
-    "title": "Home Alone",
-    "url": "https://pt.wikipedia.org/wiki/Home_Alone",
-    "views": 2226,
-    "ratio": 7.4
+    "title": "Fábio Jr.",
+    "url": "https://pt.wikipedia.org/wiki/F%C3%A1bio_Jr.",
+    "views": 4774,
+    "ratio": 15.9
    },
    {
-    "title": "Kanu",
-    "url": "https://pt.wikipedia.org/wiki/Kanu",
-    "views": 2172,
-    "ratio": 7.2
+    "title": "Paulinho (músico)",
+    "url": "https://pt.wikipedia.org/wiki/Paulinho_(m%C3%BAsico)",
+    "views": 3969,
+    "ratio": 13.2
    }
   ]
  },
