@@ -5,6 +5,7 @@ import { review } from '../domain/srs.ts'
 import { mergeData } from '../domain/backup.ts'
 import { surprise as pickSurprise } from '../domain/recommend.ts'
 import { indexSchema, packageSchema, radarSchema, type Article, type Attempt, type Backup, type Body, type Card, type CardState, type Collection, type ContentRequest, type DataPackage, type Prefs, type Question, type Radar, type Rating, type Reading, type ReviewEvent, type StudyEvent } from '../domain/schema.ts'
+import { IBOV_URL, marketSchema, parseIbov, parseMonthly, parsePtax, ptaxUrl, sgsUrl, type Market } from '../domain/market.ts'
 import { openHarvey, STORES, type DB, type StoreName } from './db.ts'
 
 type Dict<T> = Record<string, T>
@@ -12,12 +13,12 @@ export interface SyncState { status: 'idle' | 'loading' | 'ok' | 'offline' | 'er
 export interface State {
   ready: boolean; storageOk: boolean; articles: Dict<Article>; cards: Dict<Card>; questions: Dict<Question>; downloaded: Dict<true>
   readings: Dict<Reading>; collections: Dict<Collection>; cardStates: Dict<CardState>; reviewEvents: ReviewEvent[]; studyEvents: Dict<StudyEvent>
-  requests: Dict<ContentRequest>; attempts: Dict<Attempt>; prefs: Prefs; radar: Radar | null; surprises: string[]; imported: Dict<string>; sync: SyncState; radarSync: SyncState
+  requests: Dict<ContentRequest>; attempts: Dict<Attempt>; prefs: Prefs; radar: Radar | null; market: Market; marketSync: SyncState; surprises: string[]; imported: Dict<string>; sync: SyncState; radarSync: SyncState
 }
 export const defaultPrefs = (): Prefs => ({ schemaVersion: 1, priorityCategoryIds: [...DEFAULT_PRIORITIES], theme: 'system', language: 'pt-BR', newCardsPerDay: 10, wordsPerMinute: 220, autoDownload: true, textSize: 'normal', onboardingCompleted: false })
 const empty = (): State => ({
   ready: false, storageOk: true, articles: {}, cards: {}, questions: {}, downloaded: {}, readings: {}, collections: {}, cardStates: {}, reviewEvents: [], studyEvents: {},
-  requests: {}, attempts: {}, prefs: defaultPrefs(), radar: null, surprises: [], imported: {}, sync: { status: 'idle' }, radarSync: { status: 'idle' },
+  requests: {}, attempts: {}, prefs: defaultPrefs(), radar: null, market: {}, marketSync: { status: 'idle' }, surprises: [], imported: {}, sync: { status: 'idle' }, radarSync: { status: 'idle' },
 })
 export const uid = () => (typeof globalThis.crypto?.randomUUID === "function" ? crypto.randomUUID() : `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`)
 const byKey = <T,>(list: T[], k: (x: T) => string): Dict<T> => Object.fromEntries(list.map((x) => [k(x), x]))
@@ -62,14 +63,14 @@ export class HarveyStore {
     try {
       this.db = await openHarvey(this.dbName)
       const d = this.db
-      const [articles, bodyKeys, cards, questions, readings, collections, cardStates, reviewEvents, studyEvents, requests, attempts, prefs, radar, surprises, imported, lastSync, lastRadar] = await Promise.all([
+      const [articles, bodyKeys, cards, questions, readings, collections, cardStates, reviewEvents, studyEvents, requests, attempts, prefs, radar, surprises, imported, lastSync, lastRadar, market, lastMarket] = await Promise.all([
         d.getAll('articles'), d.getAllKeys('bodies'), d.getAll('cards'), d.getAll('questions'), d.getAll('readings'), d.getAll('collections'), d.getAll('cardStates'), d.getAll('reviewEvents'),
-        d.getAll('studyEvents'), d.getAll('requests'), d.getAll('attempts'), d.get('kv', 'prefs'), d.get('kv', 'radar'), d.get('kv', 'surprises'), d.get('kv', 'imported'), d.get('kv', 'lastSync'), d.get('kv', 'lastRadar'),
+        d.getAll('studyEvents'), d.getAll('requests'), d.getAll('attempts'), d.get('kv', 'prefs'), d.get('kv', 'radar'), d.get('kv', 'surprises'), d.get('kv', 'imported'), d.get('kv', 'lastSync'), d.get('kv', 'lastRadar'), d.get('kv', 'market'), d.get('kv', 'lastMarket'),
       ])
       this.set({
         articles: byKey(articles, (a) => a.id), downloaded: Object.fromEntries(bodyKeys.map((k) => [k, true as const])), cards: byKey(cards, (c) => c.id), questions: byKey(questions, (q) => q.id),
         readings: byKey(readings, (r) => r.articleId), collections: byKey(collections, (c) => c.id), cardStates: byKey(cardStates, (c) => c.cardId), reviewEvents, studyEvents: byKey(studyEvents, (e) => e.id),
-        requests: byKey(requests, (r) => r.id), attempts: byKey(attempts, (a) => a.id), prefs: { ...defaultPrefs(), ...(prefs as Prefs | undefined) }, radar: (radar as Radar) ?? null,
+        requests: byKey(requests, (r) => r.id), attempts: byKey(attempts, (a) => a.id), prefs: { ...defaultPrefs(), ...(prefs as Prefs | undefined) }, radar: (radar as Radar) ?? null, market: marketSchema.safeParse(market).data ?? {}, marketSync: { status: 'idle', lastSuccessAt: lastMarket as string | undefined },
         surprises: (surprises as string[]) ?? [], imported: (imported as Dict<string>) ?? {}, sync: { status: 'idle', lastSuccessAt: lastSync as string | undefined }, radarSync: { status: 'idle', lastSuccessAt: lastRadar as string | undefined }, ready: true,
       })
     } catch (e) { console.error('Armazenamento indisponível', e); this.db = null; this.set({ storageOk: false, ready: true }) }
@@ -81,7 +82,7 @@ export class HarveyStore {
     const t = this.now().getTime()
     if (!manual && t - this.lastAuto < 10 * 60_000) return Promise.resolve()
     this.lastAuto = t
-    this.running = Promise.all([this.syncContent(), this.syncRadar()]).then(() => {}).finally(() => { this.running = null })
+    this.running = Promise.all([this.syncContent(), this.syncRadar(), this.syncMarket()]).then(() => {}).finally(() => { this.running = null })
     return this.running
   }
   private failure(e: unknown): SyncState {
@@ -110,6 +111,22 @@ export class HarveyStore {
       this.set({ radar, radarSync: { status: 'ok', lastSuccessAt: at } })
     } catch (e) { console.warn('Radar não atualizado', e); this.set({ radarSync: { ...this.failure(e), lastSuccessAt: prev.lastSuccessAt } }) }
   }
+  /** Cada índice falha sozinho: o que não vier mantém o último valor, com a data dele. */
+  private async syncMarket() {
+    const prev = this.state.marketSync; this.set({ marketSync: { ...prev, status: 'loading' } })
+    const load = async (u: string) => { const r = await this.get(u, { cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer', signal: AbortSignal.timeout(15_000) }); if (!r.ok) throw new TypeError(`HTTP ${r.status}`); return r.json() as Promise<unknown> }
+    const jobs: { [K in keyof Market]-?: Promise<Market[K]> } = {
+      usd: load(ptaxUrl('USD', this.now())).then(parsePtax), eur: load(ptaxUrl('EUR', this.now())).then(parsePtax), ibov: load(IBOV_URL).then(parseIbov),
+      incc: load(sgsUrl(7456, 12)).then(parseMonthly), ipca: load(sgsUrl(433, 12)).then(parseMonthly),
+    }
+    const keys = Object.keys(jobs) as (keyof Market)[]; const done = await Promise.allSettled(Object.values(jobs)); const failed = done.filter((r) => r.status === 'rejected')
+    const market = { ...this.state.market, ...Object.fromEntries(done.flatMap((r, i) => r.status === 'fulfilled' ? [[keys[i], r.value]] : [])) } as Market
+    const at = failed.length === keys.length ? prev.lastSuccessAt : this.now().toISOString()
+    this.set({ market, marketSync: { ...(failed.length ? this.failure(new TypeError()) : { status: 'ok' as const }), lastSuccessAt: at } })
+    if (failed.length < keys.length) await this.write([{ store: 'kv', key: 'market', value: market }, { store: 'kv', key: 'lastMarket', value: at }])
+  }
+  /** Textos já baixados, para as curiosidades do feed. */
+  async bodies(): Promise<Body[]> { return (await this.db?.getAll('bodies').catch(() => undefined)) ?? [...this.memoryBodies.values()] }
   /** Atualiza só o conteúdo editorial. Progresso, coleções e histórico não são tocados, exceto cartões de artigos corrigidos. */
   async importPackage(pack: DataPackage, file: string) {
     const s = this.state; const ops: Write[] = []; const articles = { ...s.articles }; const cards = { ...s.cards }; const cardStates = { ...s.cardStates }; const downloaded = { ...s.downloaded }; const readings = { ...s.readings }

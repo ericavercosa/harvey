@@ -42,6 +42,11 @@ O fluxo coleta o Radar todo dia, por volta das 6h, testa e publica. O GitHub des
 ## Backup
 Perfil > **Exportar backup** cria um arquivo JSON. Guarde uma cópia fora do celular, por exemplo no Drive. **Importar backup** mostra o conteúdo antes, soma sem duplicar e não altera nada se o arquivo for inválido. Limpar os dados do Chrome apaga o progresso.
 
+## Tela Hoje
+Abre no painel econômico; deslizar passa para o feed, com um assunto por tela: artigos, perguntas, termos, datas, ganchos de conversa, manchetes e assuntos em alta (`src/domain/pulse.ts`). Depois de 30 minutos fora do app, volta ao painel com outra ordem.
+
+O celular busca os números direto das fontes públicas, sem chave (`src/domain/market.ts`): dólar e euro pela PTAX de venda, IPCA (série 433) e INCC-M (série 7456) no Banco Central; Ibovespa na B3, com atraso. O acumulado de 12 meses é calculado a partir das variações mensais. A PTAX sai em boletins nos dias úteis e não é a cotação minuto a minuto. Se uma fonte falhar, o app mantém o último valor, com a data.
+
 ## Conteúdo
 Os artigos ficam em `editorial/`, `npm run fotos -- <pasta>` busca as imagens e `npm run conteudo` valida e gera `public/content/`. Veja [docs/EDITORIAL.md](docs/EDITORIAL.md).
 
