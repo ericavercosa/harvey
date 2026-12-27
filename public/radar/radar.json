@@ -1,53 +1,80 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-26T15:41:23.975Z",
+ "generatedAt": "2026-12-27T16:09:52.316Z",
  "items": [
   {
-   "id": "690626a14a3eaf1c",
-   "title": "Com temperatura elevada, Rio entra no quarto dia com nível de Calor 5",
-   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/com-temperatura-elevada-rio-entra-no-quarto-dia-com-nivel-de-calor-5",
+   "id": "829969bc6739fe4d",
+   "title": "Milhares de cariocas sofrem quinto dia de calor extremo sem energia",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/milhares-de-cariocas-sofrem-quinto-dia-de-calor-extremo-sem-energia",
    "source": "Agência Brasil",
-   "publishedAt": "2026-12-26T14:55:00.000Z",
+   "publishedAt": "2026-12-27T15:14:00.000Z",
    "alsoIn": []
   },
   {
-   "id": "e8f33da7b58821c8",
-   "title": "Casa de idosos em Porto Belo estava com alvará regular, diz prefeitura",
-   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-idosos-em-porto-belo-estava-com-alvara-regular-diz-prefeitura",
+   "id": "a8cc2ee3f0e9bb34",
+   "title": "Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-anuncia-pacote-de-apoio-vitimas-das-chuvas-em-ms",
    "source": "Agência Brasil",
-   "publishedAt": "2026-12-26T14:31:00.000Z",
+   "publishedAt": "2026-12-27T14:00:00.000Z",
+   "categoryId": "economia",
    "alsoIn": []
   },
   {
-   "id": "34f01e6583de723e",
-   "title": "Vizinho de casa de repouso salvou cinco idosos em Porto Belo",
-   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vizinho-de-casa-de-repouso-conta-que-salvou-5-idosos-em-porto-belo",
+   "id": "7ea26b84062047e0",
+   "title": "Rio enfrenta neste domingo o quinto dia em alerta máximo de calor",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-enfrenta-neste-domingo-o-quinto-dia-em-alerta-maximo-de-calor",
    "source": "Agência Brasil",
-   "publishedAt": "2026-12-26T14:24:00.000Z",
+   "publishedAt": "2026-12-27T13:48:00.000Z",
    "alsoIn": []
   },
   {
-   "id": "8fd143293da3fdf6",
-   "title": "Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC)",
-   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc",
+   "id": "2cc62bb1e5ad209b",
+   "title": "PF prende advogado investigado por incitar atentado contra Lula",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-prende-advogado-investigado-por-incitar-atentado-contra-lula",
    "source": "Agência Brasil",
-   "publishedAt": "2026-12-26T13:25:00.000Z",
+   "publishedAt": "2026-12-27T13:17:00.000Z",
    "alsoIn": []
   },
   {
-   "id": "aa07479065736ccd",
-   "title": "Justiça manda restabelecer energia a consumidores no Rio",
-   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/acao-manda-restabelecer-fornecimento-de-energia-consumidores-no-rio",
+   "id": "6fb5e5594f1f8857",
+   "title": "Projeto vai reintroduzir antas em área de Mata Atlântica no Rio",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/projeto-vai-reintroduzir-antas-em-area-de-mata-atlantica-no-rio",
    "source": "Agência Brasil",
-   "publishedAt": "2026-12-26T13:02:00.000Z",
+   "publishedAt": "2026-12-27T12:49:00.000Z",
    "alsoIn": []
   },
   {
-   "id": "cfd01d7e83d41002",
-   "title": "Capital paulista tem Natal mais quente desde 1943",
-   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/capital-paulista-registra-natal-mais-quente-desde-1943",
+   "id": "6865135c8067625c",
+   "title": "Cidade de São Paulo tem dia mais quente do ano, com 37,2°C",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-tem-dia-mais-quente-do-ano-com-372degc",
    "source": "Agência Brasil",
-   "publishedAt": "2026-12-26T12:24:00.000Z",
+   "publishedAt": "2026-12-26T20:08:00.000Z",
+   "alsoIn": []
+  },
+  {
+   "id": "6cd830c093cce09d",
+   "title": "Polícia do Rio apura morte de jovem na Cidade de Deus",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-do-rio-apura-morte-de-jovem-na-cidade-de-deus",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-26T20:00:00.000Z",
+   "alsoIn": []
+  },
+  {
+   "id": "b9209a52d16d96c2",
+   "title": "Palmeirenses Gómez e Flaco disputam Rei da America com Messi e Paredes",
+   "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeirenses-gomez-e-flaco-disputam-rei-da-america-com-messi-e-paredes",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-26T19:04:00.000Z",
+   "categoryId": "esportes",
+   "alsoIn": []
+  },
+  {
+   "id": "492be99bb87f12c4",
+   "title": "Programação leva público ao Museu da Imagem e do Som no Rio",
+   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/programacao-diversa-leva-publico-ao-museu-da-imagem-e-do-som-no-rio",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-26T17:37:00.000Z",
+   "categoryId": "arte-cultura",
    "alsoIn": []
   },
   {
@@ -121,166 +148,49 @@
    "publishedAt": "2026-12-24T17:28:00.000Z",
    "categoryId": "economia",
    "alsoIn": []
-  },
-  {
-   "id": "63022fcdb16a429d",
-   "title": "Governo brasileiro repudia declarações dos EUA contra Cuba",
-   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/governo-brasileiro-repudia-declaracoes-dos-eua-contra-cuba",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-24T15:17:00.000Z",
-   "categoryId": "geopolitica",
-   "alsoIn": []
-  },
-  {
-   "id": "f8db8b2253d284ef",
-   "title": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-24T15:06:00.000Z",
-   "categoryId": "economia",
-   "alsoIn": []
-  },
-  {
-   "id": "b0901edd2fdd9953",
-   "title": "TV Brasil e Rádio Nacional exibem especial de Natal de Teresa Cristina",
-   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-e-radio-nacional-exibem-especial-de-natal-de-teresa-cristina",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-24T12:30:00.000Z",
-   "categoryId": "arte-cultura",
-   "alsoIn": []
-  },
-  {
-   "id": "4c86a3e3f051990b",
-   "title": "Natal: saiba como diferentes religiões celebram o nascimento de Cristo",
-   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/natal-saiba-como-diferentes-religioes-celebram-o-nascimento-de-cristo",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-24T12:15:00.000Z",
-   "categoryId": "arte-cultura",
-   "alsoIn": []
-  },
-  {
-   "id": "742b0693b70fef1e",
-   "title": "ONU marca Dia Internacional contra o Crime Cibernético",
-   "url": "https://news.un.org/feed/view/pt/story/2026/12/1855246",
-   "source": "ONU News",
-   "publishedAt": "2026-12-24T12:00:00.000Z",
-   "categoryId": "geopolitica",
-   "alsoIn": []
-  },
-  {
-   "id": "cef1ba6c10f4a7d9",
-   "title": "Quênia informa estar há mais de 40 dias sem qualquer caso de ebola",
-   "url": "https://news.un.org/feed/view/pt/story/2026/12/1855243",
-   "source": "ONU News",
-   "publishedAt": "2026-12-24T12:00:00.000Z",
-   "categoryId": "geopolitica",
-   "alsoIn": []
-  },
-  {
-   "id": "fc23dcadbe17e0d7",
-   "title": "Missão de Apuração sobre Irã alerta para aumento da repressão",
-   "url": "https://news.un.org/feed/view/pt/story/2026/12/1855237",
-   "source": "ONU News",
-   "publishedAt": "2026-12-24T12:00:00.000Z",
-   "categoryId": "geopolitica",
-   "alsoIn": []
-  },
-  {
-   "id": "304d850eca6f20f1",
-   "title": "Recordar TV especial de Natal celebra Clara Nunes na TV Brasil",
-   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/recordar-tv-especial-de-natal-celebra-clara-nunes-na-tv-brasil",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-24T11:40:00.000Z",
-   "categoryId": "arte-cultura",
-   "alsoIn": []
-  },
-  {
-   "id": "4847529f87751553",
-   "title": "Comissão aprova criação de sistema nacional para mapear violência contra mulheres com deficiência",
-   "url": "https://www.camara.leg.br/noticias/1332465-comissao-aprova-criacao-de-sistema-nacional-para-mapear-violencia-contra-mulheres-com-deficiencia",
-   "source": "Agência Câmara",
-   "publishedAt": "2026-12-23T20:22:00.000Z",
-   "categoryId": "politica-sociedade",
-   "alsoIn": []
-  },
-  {
-   "id": "9835a3627da750d3",
-   "title": "Radialista Mara Régia entra para galeria do Museu da Imagem e do Som",
-   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/radialista-mara-regia-entra-para-galeria-do-museu-da-imagem-e-do-som",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-23T19:33:00.000Z",
-   "categoryId": "arte-cultura",
-   "alsoIn": []
-  },
-  {
-   "id": "d0ba701ed2462418",
-   "title": "Botafogo anuncia Paulo Pezzolano como técnico na campanha da Série B",
-   "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/botafogo-anuncia-paulo-pezzolano-como-tecnico-na-campanha-da-serie-b",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-23T19:07:00.000Z",
-   "categoryId": "esportes",
-   "alsoIn": []
-  },
-  {
-   "id": "4a21f1dedb6e2f08",
-   "title": "Comissão aprova projeto que estende benefício tributário de áreas de livre comércio a todos os estados do Norte",
-   "url": "https://www.camara.leg.br/noticias/1332441-comissao-aprova-projeto-que-estende-beneficio-tributario-de-areas-de-livre-comercio-a-todos-os-estados-do-norte",
-   "source": "Agência Câmara",
-   "publishedAt": "2026-12-23T18:31:00.000Z",
-   "categoryId": "politica-sociedade",
-   "alsoIn": []
-  },
-  {
-   "id": "b24d36b69b15e713",
-   "title": "Projeto confirma período de auxílio-doença como tempo de contribuição para a Previdência",
-   "url": "https://www.camara.leg.br/noticias/1308172-projeto-confirma-periodo-de-auxilio-doenca-como-tempo-de-contribuicao-para-a-previdencia",
-   "source": "Agência Câmara",
-   "publishedAt": "2026-12-23T17:03:00.000Z",
-   "categoryId": "politica-sociedade",
-   "alsoIn": []
   }
  ],
  "trends": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "method": "Páginas da Wikipédia em português lidas pelo menos 3 vezes mais que na média dos 7 dias anteriores. Mede curiosidade, não importância.",
   "source": "Wikimedia, estatísticas públicas de acesso",
   "sourceUrl": "https://pageviews.wmcloud.org/topviews/?project=pt.wikipedia.org",
   "items": [
    {
-    "title": "Natal",
-    "url": "https://pt.wikipedia.org/wiki/Natal",
-    "views": 7862,
-    "ratio": 3.3
+    "title": "MC Loma",
+    "url": "https://pt.wikipedia.org/wiki/MC_Loma",
+    "views": 6710,
+    "ratio": 22.4
+   },
+   {
+    "title": "Dominic McLaughlin",
+    "url": "https://pt.wikipedia.org/wiki/Dominic_McLaughlin",
+    "views": 6678,
+    "ratio": 9
    },
    {
     "title": "Roupa Nova",
     "url": "https://pt.wikipedia.org/wiki/Roupa_Nova",
-    "views": 6360,
-    "ratio": 21.2
+    "views": 6518,
+    "ratio": 7.2
    },
    {
-    "title": "Macaulay Culkin",
-    "url": "https://pt.wikipedia.org/wiki/Macaulay_Culkin",
-    "views": 5723,
-    "ratio": 4.9
+    "title": "Rogério Márcico",
+    "url": "https://pt.wikipedia.org/wiki/Rog%C3%A9rio_M%C3%A1rcico",
+    "views": 4947,
+    "ratio": 16.5
    },
    {
-    "title": "George Michael",
-    "url": "https://pt.wikipedia.org/wiki/George_Michael",
-    "views": 5184,
-    "ratio": 6.7
+    "title": "Harry Potter (série de televisão)",
+    "url": "https://pt.wikipedia.org/wiki/Harry_Potter_(s%C3%A9rie_de_televis%C3%A3o)",
+    "views": 4568,
+    "ratio": 8.4
    },
    {
-    "title": "Fábio Jr.",
-    "url": "https://pt.wikipedia.org/wiki/F%C3%A1bio_Jr.",
-    "views": 4774,
-    "ratio": 15.9
-   },
-   {
-    "title": "Paulinho (músico)",
-    "url": "https://pt.wikipedia.org/wiki/Paulinho_(m%C3%BAsico)",
-    "views": 3969,
-    "ratio": 13.2
+    "title": "Avenida Brasil 2",
+    "url": "https://pt.wikipedia.org/wiki/Avenida_Brasil_2",
+    "views": 3364,
+    "ratio": 3.8
    }
   ]
  },
