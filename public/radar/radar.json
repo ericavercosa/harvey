@@ -1,13 +1,297 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-27T16:09:52.316Z",
+ "generatedAt": "2026-12-28T20:00:48.097Z",
  "items": [
   {
-   "id": "829969bc6739fe4d",
-   "title": "Milhares de cariocas sofrem quinto dia de calor extremo sem energia",
-   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/milhares-de-cariocas-sofrem-quinto-dia-de-calor-extremo-sem-energia",
+   "id": "88e747b752f05974",
+   "title": "Medida provisória abre crédito de R$ 3 bilhões para pagar precatórios do Fundef",
+   "url": "https://www.camara.leg.br/noticias/1332771-medida-provisoria-abre-credito-de-r-3-bilhoes-para-pagar-precatorios-do-fundef",
+   "source": "Agência Câmara",
+   "publishedAt": "2026-12-28T19:54:00.000Z",
+   "categoryId": "politica-sociedade",
+   "alsoIn": []
+  },
+  {
+   "id": "f8646b198c7a340d",
+   "title": "Manifestantes queimam bandeira dos EUA em ato contra ataque a Cuba",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/manifestantes-queimam-bandeira-dos-eua-em-ato-contra-ataque-cuba",
    "source": "Agência Brasil",
-   "publishedAt": "2026-12-27T15:14:00.000Z",
+   "publishedAt": "2026-12-28T19:49:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "314919a80b35e7d3",
+   "title": "São Silvestre antecipa largada por causa do calor; veja novos horários",
+   "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/sao-silvestre-antecipa-largada-por-causa-do-calor-veja-novos-horarios",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-28T19:47:00.000Z",
+   "categoryId": "esportes",
+   "alsoIn": []
+  },
+  {
+   "id": "51dd50ab5365b4e5",
+   "title": "Secretário-Geral da ONU condena agressão militar dos EUA contra Cuba",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/secretario-geral-da-onu-condena-agressao-militar-dos-eua-contra-cuba",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-28T19:44:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "f921df17a3cba094",
+   "title": "Anvisa proíbe bioestimulador de colágeno falsificado",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-bioestimulador-de-colageno-falsificado",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-28T19:16:00.000Z",
+   "alsoIn": []
+  },
+  {
+   "id": "07f481e9115cdbe1",
+   "title": "Comissão aprova criação de programa para valorizar orientadores na residência médica",
+   "url": "https://www.camara.leg.br/noticias/1332436-comissao-aprova-criacao-de-programa-para-valorizar-orientadores-na-residencia-medica",
+   "source": "Agência Câmara",
+   "publishedAt": "2026-12-28T19:04:00.000Z",
+   "categoryId": "politica-sociedade",
+   "alsoIn": []
+  },
+  {
+   "id": "4b072a0cae9b771e",
+   "title": "Demissões na Sabesp após privatização afetam qualidade da água",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/demissoes-na-sabesp-apos-privatizacao-afetam-qualidade-da-agua",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-28T18:57:00.000Z",
+   "alsoIn": []
+  },
+  {
+   "id": "319fe454d5efdcd2",
+   "title": "País terá 953 municípios em alerta para excesso de calor nesta semana",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pais-tera-953-municipios-em-alerta-para-excesso-de-calor-nesta-semana",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-28T18:54:00.000Z",
+   "alsoIn": []
+  },
+  {
+   "id": "d6bfae5bf68a3709",
+   "title": "Anvisa aprova registro de insulina de aplicação semanal",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-aprova-registro-de-insulina-de-aplicacao-semanal",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-28T18:23:00.000Z",
+   "alsoIn": []
+  },
+  {
+   "id": "10ef91c4f1469087",
+   "title": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-de-inflacao-e-reduz-de-crescimento-economico",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-28T18:13:00.000Z",
+   "categoryId": "economia",
+   "alsoIn": []
+  },
+  {
+   "id": "721d1e9849847665",
+   "title": "Lei fixa idade máxima para ingresso nas polícias e nos bombeiros militares",
+   "url": "https://www.camara.leg.br/noticias/1332844-lei-fixa-idade-maxima-para-ingresso-nas-policias-e-nos-bombeiros-militares",
+   "source": "Agência Câmara",
+   "publishedAt": "2026-12-28T18:02:00.000Z",
+   "categoryId": "politica-sociedade",
+   "alsoIn": []
+  },
+  {
+   "id": "cf19273bb9a374d9",
+   "title": "Cubanos tentam manter rotina após ataque do Estados Unidos",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cubanos-tentam-manter-rotina-apos-ataque-do-estados-unidos",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-28T17:47:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "81ab50545490e3a1",
+   "title": "Manifestantes em São Paulo condenam ataques dos EUA a Cuba",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/manifestantes-em-sao-paulo-condenam-ataque-dos-eua-cuba",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-28T17:37:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "30954685dae03b20",
+   "title": "Hugo Motta condena ataques dos Estados Unidos contra Cuba e defende solução pacífica",
+   "url": "https://www.camara.leg.br/noticias/1332856-hugo-motta-condena-ataques-dos-estados-unidos-contra-cuba-e-defende-solucao-pacifica",
+   "source": "Agência Câmara",
+   "publishedAt": "2026-12-28T17:28:00.000Z",
+   "categoryId": "politica-sociedade",
+   "alsoIn": []
+  },
+  {
+   "id": "b6e3db3487cc9c3f",
+   "title": "Comissão aprova exigência de socorristas em casas de shows e estabelecimentos de grande circulação",
+   "url": "https://www.camara.leg.br/noticias/1332507-comissao-aprova-exigencia-de-socorristas-em-casas-de-shows-e-estabelecimentos-de-grande-circulacao",
+   "source": "Agência Câmara",
+   "publishedAt": "2026-12-28T17:15:00.000Z",
+   "categoryId": "politica-sociedade",
+   "alsoIn": []
+  },
+  {
+   "id": "a5d2dec456e1fbc9",
+   "title": "Moraes nega redução de pena ao ex-deputado Daniel Silveira",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-reducao-de-pena-ao-ex-deputado-daniel-silveira",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-28T16:45:00.000Z",
+   "alsoIn": []
+  },
+  {
+   "id": "36145e2b6b10565d",
+   "title": "Trump diz que Cuba é ameaça e promete devastação caso haja retaliação",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-diz-que-cuba-e-ameaca-e-promete-devastacao-caso-haja-retaliacao",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-28T16:31:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "f076c1bbba46bd9a",
+   "title": "Por que os EUA atacaram Cuba, e o que acontece agora?",
+   "url": "https://theconversation.com/por-que-os-eua-atacaram-cuba-e-o-que-acontece-agora-299658",
+   "source": "The Conversation Brasil",
+   "publishedAt": "2026-12-28T16:24:03.000Z",
+   "categoryId": "ciencia",
+   "alsoIn": []
+  },
+  {
+   "id": "476872e0b9b9fa3d",
+   "title": "Em meio a calor, CBAt pede que São Silvestre inicie duas horas antes",
+   "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/em-meio-calor-cbat-pede-que-sao-silvestre-inicie-duas-horas-antes",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-28T16:10:00.000Z",
+   "categoryId": "esportes",
+   "alsoIn": []
+  },
+  {
+   "id": "313c4ceacef021cc",
+   "title": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-28T15:27:00.000Z",
+   "categoryId": "economia",
+   "alsoIn": []
+  },
+  {
+   "id": "e5dba2d932361ddb",
+   "title": "Quando falta água, terra não basta: o papel da falta de infraestrutura na crise hídrica no Cerrado",
+   "url": "https://theconversation.com/quando-falta-agua-terra-nao-basta-o-papel-da-falta-de-infraestrutura-na-crise-hidrica-no-cerrado-298581",
+   "source": "The Conversation Brasil",
+   "publishedAt": "2026-12-28T15:12:26.000Z",
+   "categoryId": "ciencia",
+   "alsoIn": []
+  },
+  {
+   "id": "a3d78789b2c8c563",
+   "title": "Cuba rompe relações diplomáticas com os EUA e pede ação da ONU",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cuba-rompe-relacoes-diplomaticas-com-os-eua-e-pede-acao-da-onu",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-28T15:00:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "3f74613866621397",
+   "title": "O que significa a IA ser consciente? Uma filósofa que estuda ética da IA explica",
+   "url": "https://theconversation.com/o-que-significa-a-ia-ser-consciente-uma-filosofa-que-estuda-etica-da-ia-explica-299237",
+   "source": "The Conversation Brasil",
+   "publishedAt": "2026-12-28T14:48:45.000Z",
+   "categoryId": "ciencia",
+   "alsoIn": []
+  },
+  {
+   "id": "86f91b5348a5a024",
+   "title": "Sou jovem, devo me preocupar com a doença de Alzheimer?",
+   "url": "https://theconversation.com/sou-jovem-devo-me-preocupar-com-a-doenca-de-alzheimer-299528",
+   "source": "The Conversation Brasil",
+   "publishedAt": "2026-12-28T14:45:16.000Z",
+   "categoryId": "ciencia",
+   "alsoIn": []
+  },
+  {
+   "id": "37ea42e1e48b15e4",
+   "title": "Da folha aos satélites: IA é treinada para analisar manguezais com contaminação por petróleo",
+   "url": "https://theconversation.com/da-folha-aos-satelites-ia-e-treinada-para-analisar-manguezais-com-contaminacao-por-petroleo-299054",
+   "source": "The Conversation Brasil",
+   "publishedAt": "2026-12-28T13:53:36.000Z",
+   "categoryId": "ciencia",
+   "alsoIn": []
+  },
+  {
+   "id": "aafbdeb3c53f79e8",
+   "title": "Para onde a IA vai em 2027? As tendências que podem marcar o ano que se aproxima",
+   "url": "https://theconversation.com/para-onde-a-ia-vai-em-2027-as-tendencias-que-podem-marcar-o-ano-que-se-aproxima-299517",
+   "source": "The Conversation Brasil",
+   "publishedAt": "2026-12-28T13:48:46.000Z",
+   "categoryId": "ciencia",
+   "alsoIn": []
+  },
+  {
+   "id": "4525f856a8cf7c21",
+   "title": "Líder da ONU condena ataque a Cuba e diz que mundo não pode ter mais um conflito",
+   "url": "https://news.un.org/feed/view/pt/story/2026/12/1855260",
+   "source": "ONU News",
+   "publishedAt": "2026-12-28T12:00:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "315e9b3ef0a370f8",
+   "title": "ONU: Guerra no Sudão cruza fronteiras e pode refletir-se no Chifre da África",
+   "url": "https://news.un.org/feed/view/pt/story/2026/12/1855255",
+   "source": "ONU News",
+   "publishedAt": "2026-12-28T12:00:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "9ace5f570bc36f8d",
+   "title": "Escassez de areia para construção pode travar o desenvolvimento, diz relatório",
+   "url": "https://news.un.org/feed/view/pt/story/2026/12/1855253",
+   "source": "ONU News",
+   "publishedAt": "2026-12-28T12:00:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "17e6376894f9ae0f",
+   "title": "ONU leva apoio ao Equador após chuvas que mataram mais de 100",
+   "url": "https://news.un.org/feed/view/pt/story/2026/12/1855250",
+   "source": "ONU News",
+   "publishedAt": "2026-12-28T12:00:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "dfeec4f7750bacee",
+   "title": "Escalada do conflito no Sudão leva milhares a fugir no sudeste",
+   "url": "https://news.un.org/feed/view/pt/story/2026/12/1855248",
+   "source": "ONU News",
+   "publishedAt": "2026-12-28T12:00:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "b98b12809a39bf5a",
+   "title": "Retrospectiva: Palmeiras sobressai na temporada e seleção decepciona",
+   "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/retrospectiva-palmeiras-sobressai-na-temporada-e-selecao-decepciona",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-28T10:31:00.000Z",
+   "categoryId": "esportes",
+   "alsoIn": []
+  },
+  {
+   "id": "70c4317399247b4c",
+   "title": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-27T18:24:00.000Z",
+   "categoryId": "economia",
    "alsoIn": []
   },
   {
@@ -17,46 +301,6 @@
    "source": "Agência Brasil",
    "publishedAt": "2026-12-27T14:00:00.000Z",
    "categoryId": "economia",
-   "alsoIn": []
-  },
-  {
-   "id": "7ea26b84062047e0",
-   "title": "Rio enfrenta neste domingo o quinto dia em alerta máximo de calor",
-   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-enfrenta-neste-domingo-o-quinto-dia-em-alerta-maximo-de-calor",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-27T13:48:00.000Z",
-   "alsoIn": []
-  },
-  {
-   "id": "2cc62bb1e5ad209b",
-   "title": "PF prende advogado investigado por incitar atentado contra Lula",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-prende-advogado-investigado-por-incitar-atentado-contra-lula",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-27T13:17:00.000Z",
-   "alsoIn": []
-  },
-  {
-   "id": "6fb5e5594f1f8857",
-   "title": "Projeto vai reintroduzir antas em área de Mata Atlântica no Rio",
-   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/projeto-vai-reintroduzir-antas-em-area-de-mata-atlantica-no-rio",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-27T12:49:00.000Z",
-   "alsoIn": []
-  },
-  {
-   "id": "6865135c8067625c",
-   "title": "Cidade de São Paulo tem dia mais quente do ano, com 37,2°C",
-   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-tem-dia-mais-quente-do-ano-com-372degc",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-26T20:08:00.000Z",
-   "alsoIn": []
-  },
-  {
-   "id": "6cd830c093cce09d",
-   "title": "Polícia do Rio apura morte de jovem na Cidade de Deus",
-   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-do-rio-apura-morte-de-jovem-na-cidade-de-deus",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-26T20:00:00.000Z",
    "alsoIn": []
   },
   {
@@ -94,103 +338,49 @@
    "publishedAt": "2026-12-25T20:05:00.000Z",
    "categoryId": "economia",
    "alsoIn": []
-  },
-  {
-   "id": "c09916330ef5352c",
-   "title": "Nigéria: tumulto mata 19 após boato sobre distribuição de comida",
-   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/nigeria-tumulto-mata-19-apos-boato-sobre-distribuicao-de-comida",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-25T15:26:00.000Z",
-   "categoryId": "geopolitica",
-   "alsoIn": []
-  },
-  {
-   "id": "7846273caef9e2da",
-   "title": "Saiba regras para trocar e devolver compras de Natal em lojas",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-25T13:19:00.000Z",
-   "categoryId": "economia",
-   "alsoIn": []
-  },
-  {
-   "id": "d5eb4b800b5133c1",
-   "title": "Isolamento entre o mar e a floresta: o laboratório natural da Restinga da Marambaia",
-   "url": "https://theconversation.com/isolamento-entre-o-mar-e-a-floresta-o-laboratorio-natural-da-restinga-da-marambaia-298552",
-   "source": "The Conversation Brasil",
-   "publishedAt": "2026-12-24T22:20:41.000Z",
-   "categoryId": "ciencia",
-   "alsoIn": []
-  },
-  {
-   "id": "285a347b67fabfe8",
-   "title": "Governo divulga datas de pagamento do Bolsa Família 2027; confira",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-24T20:38:00.000Z",
-   "categoryId": "economia",
-   "alsoIn": []
-  },
-  {
-   "id": "c4e206ef1afcf07e",
-   "title": "Plataforma P-79 atinge topo de produção diária de 180 mil barris",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-p-79-atinge-topo-de-producao-180-mil-barris",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-24T20:17:00.000Z",
-   "categoryId": "economia",
-   "alsoIn": []
-  },
-  {
-   "id": "e10fbfceabd86740",
-   "title": "Barcos da Previdência fazem mais de 58 mil atendimentos em 2026",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/barcos-da-previdencia-fazem-mais-de-58-mil-atendimentos-em-2026",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-24T17:28:00.000Z",
-   "categoryId": "economia",
-   "alsoIn": []
   }
  ],
  "trends": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "method": "Páginas da Wikipédia em português lidas pelo menos 3 vezes mais que na média dos 7 dias anteriores. Mede curiosidade, não importância.",
   "source": "Wikimedia, estatísticas públicas de acesso",
   "sourceUrl": "https://pageviews.wmcloud.org/topviews/?project=pt.wikipedia.org",
   "items": [
    {
-    "title": "MC Loma",
-    "url": "https://pt.wikipedia.org/wiki/MC_Loma",
-    "views": 6710,
-    "ratio": 22.4
+    "title": "Rogério Márcico",
+    "url": "https://pt.wikipedia.org/wiki/Rog%C3%A9rio_M%C3%A1rcico",
+    "views": 8864,
+    "ratio": 12.5
+   },
+   {
+    "title": "Freddie Mercury",
+    "url": "https://pt.wikipedia.org/wiki/Freddie_Mercury",
+    "views": 6890,
+    "ratio": 15
+   },
+   {
+    "title": "Hytalo Santos",
+    "url": "https://pt.wikipedia.org/wiki/Hytalo_Santos",
+    "views": 5539,
+    "ratio": 18.5
    },
    {
     "title": "Dominic McLaughlin",
     "url": "https://pt.wikipedia.org/wiki/Dominic_McLaughlin",
-    "views": 6678,
-    "ratio": 9
+    "views": 5223,
+    "ratio": 3.1
    },
    {
-    "title": "Roupa Nova",
-    "url": "https://pt.wikipedia.org/wiki/Roupa_Nova",
-    "views": 6518,
-    "ratio": 7.2
+    "title": "Titãs (banda)",
+    "url": "https://pt.wikipedia.org/wiki/Tit%C3%A3s_(banda)",
+    "views": 4094,
+    "ratio": 13.6
    },
    {
-    "title": "Rogério Márcico",
-    "url": "https://pt.wikipedia.org/wiki/Rog%C3%A9rio_M%C3%A1rcico",
-    "views": 4947,
-    "ratio": 16.5
-   },
-   {
-    "title": "Harry Potter (série de televisão)",
-    "url": "https://pt.wikipedia.org/wiki/Harry_Potter_(s%C3%A9rie_de_televis%C3%A3o)",
-    "views": 4568,
-    "ratio": 8.4
-   },
-   {
-    "title": "Avenida Brasil 2",
-    "url": "https://pt.wikipedia.org/wiki/Avenida_Brasil_2",
-    "views": 3364,
-    "ratio": 3.8
+    "title": "Tony Bellotto",
+    "url": "https://pt.wikipedia.org/wiki/Tony_Bellotto",
+    "views": 3789,
+    "ratio": 12.6
    }
   ]
  },
