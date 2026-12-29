@@ -1,23 +1,257 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T20:00:48.097Z",
+ "generatedAt": "2026-12-29T17:15:25.385Z",
  "items": [
   {
-   "id": "88e747b752f05974",
-   "title": "Medida provisória abre crédito de R$ 3 bilhões para pagar precatórios do Fundef",
-   "url": "https://www.camara.leg.br/noticias/1332771-medida-provisoria-abre-credito-de-r-3-bilhoes-para-pagar-precatorios-do-fundef",
+   "id": "4feba3b7c797cdcf",
+   "title": "Comissão de Constituição e Justiça aprova programa de certificação do artesanato brasileiro",
+   "url": "https://www.camara.leg.br/noticias/1332975-comissao-de-constituicao-e-justica-aprova-programa-de-certificacao-do-artesanato-brasileiro",
    "source": "Agência Câmara",
-   "publishedAt": "2026-12-28T19:54:00.000Z",
+   "publishedAt": "2026-12-29T16:41:00.000Z",
    "categoryId": "politica-sociedade",
    "alsoIn": []
   },
   {
-   "id": "f8646b198c7a340d",
-   "title": "Manifestantes queimam bandeira dos EUA em ato contra ataque a Cuba",
-   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/manifestantes-queimam-bandeira-dos-eua-em-ato-contra-ataque-cuba",
+   "id": "57f0eb5388fec913",
+   "title": "IGP-M desacelera para 0,43% em dezembro e fecha o ano em 6,73%",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/igp-m-desacelera-para-043-em-dezembro-e-fecha-o-ano-em-673",
    "source": "Agência Brasil",
-   "publishedAt": "2026-12-28T19:49:00.000Z",
+   "publishedAt": "2026-12-29T16:25:00.000Z",
+   "categoryId": "economia",
+   "alsoIn": []
+  },
+  {
+   "id": "1800a5ca7af19fb8",
+   "title": "Comissão aprova projeto que exige detalhamento de gastos orçamentários com crianças e adolescentes",
+   "url": "https://www.camara.leg.br/noticias/1333127-comissao-aprova-projeto-que-exige-detalhamento-de-gastos-orcamentarios-com-criancas-e-adolescentes",
+   "source": "Agência Câmara",
+   "publishedAt": "2026-12-29T15:39:00.000Z",
+   "categoryId": "politica-sociedade",
+   "alsoIn": []
+  },
+  {
+   "id": "dd6040ee6e9504d2",
+   "title": "Governo veta projeto que proíbe alterações no texto da Bíblia",
+   "url": "https://www.camara.leg.br/noticias/1333035-governo-veta-projeto-que-proibe-alteracoes-no-texto-da-biblia",
+   "source": "Agência Câmara",
+   "publishedAt": "2026-12-29T15:26:00.000Z",
+   "categoryId": "politica-sociedade",
+   "alsoIn": []
+  },
+  {
+   "id": "c3275ccc7ef4238b",
+   "title": "TCDF: Gilmar Mendes pede explicação sobre pagamento de penduricalhos",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tcdf-gilmar-mendes-pede-explicacao-sobre-pagamento-de-penduricalhos",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-29T15:23:00.000Z",
+   "alsoIn": []
+  },
+  {
+   "id": "eeaaaac2f00646f7",
+   "title": "Gabaritos da reaplicação do Enem estão disponíveis; veja como acessar",
+   "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/gabaritos-da-reaplicacao-do-enem-estao-disponiveis-veja-como-acessar",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-29T15:09:00.000Z",
+   "alsoIn": []
+  },
+  {
+   "id": "8c6d6eb73607d2c7",
+   "title": "ONU alerta para aumento de ataques contra pessoas LGBTQIA+ no mundo",
+   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/onu-alerta-para-aumento-de-ataques-contra-pessoas-lgbtq-no-mundo",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-29T14:23:00.000Z",
    "categoryId": "geopolitica",
+   "alsoIn": [
+    {
+     "source": "ONU News",
+     "url": "https://news.un.org/feed/view/pt/story/2026/12/1855261"
+    }
+   ]
+  },
+  {
+   "id": "b456f480a6b6d9d6",
+   "title": "Ministério reforça combate em áreas que levam fumaça a Santarém",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ministerio-reforca-combate-em-areas-que-levam-fumaca-santarem",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-29T14:20:00.000Z",
+   "alsoIn": []
+  },
+  {
+   "id": "f54679c95f3e62eb",
+   "title": "Lei cria símbolo nacional de acessibilidade para pessoas com visão monocular",
+   "url": "https://www.camara.leg.br/noticias/1332773-lei-cria-simbolo-nacional-de-acessibilidade-para-pessoas-com-visao-monocular",
+   "source": "Agência Câmara",
+   "publishedAt": "2026-12-29T14:03:00.000Z",
+   "categoryId": "politica-sociedade",
+   "alsoIn": []
+  },
+  {
+   "id": "15c9198c90b19a80",
+   "title": "Anvisa determina recolhimento de lote de água Indaiá",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/anvisa-determina-recolhimento-de-lote-de-agua-indaia",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-29T13:52:00.000Z",
+   "alsoIn": []
+  },
+  {
+   "id": "1c71edabe2d23a4f",
+   "title": "Deputada eleita Anielle Franco denuncia ameaça de morte à PF",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/deputada-eleita-anielle-franco-denuncia-ameaca-de-morte-pf",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-29T13:46:00.000Z",
+   "alsoIn": []
+  },
+  {
+   "id": "c5c2ea838e1efa60",
+   "title": "Conselho de Segurança da ONU se reúne para discutir ataque a Cuba",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/conselho-de-seguranca-da-onu-se-reune-para-discutir-ataque-cuba",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-29T13:44:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "514b352ce7798e76",
+   "title": "Desemprego cai para 5%, menor taxa desde 2012",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desemprego-cai-para-5-menor-taxa-desde-2012",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-29T13:17:00.000Z",
+   "categoryId": "economia",
+   "alsoIn": []
+  },
+  {
+   "id": "a4d37fa15dfd803d",
+   "title": "Ataque a Cuba ameaça todos, diz Assembleia Internacional dos Povos",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/ataque-cuba-ameaca-todos-diz-assembleia-internacional-dos-povos",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-29T12:51:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "3790298ba1f7d922",
+   "title": "Comissão aprova projeto que criminaliza conteúdo sexual criado por IA sem autorização",
+   "url": "https://www.camara.leg.br/noticias/1332967-comissao-aprova-projeto-que-criminaliza-conteudo-sexual-criado-por-ia-sem-autorizacao",
+   "source": "Agência Câmara",
+   "publishedAt": "2026-12-29T12:51:00.000Z",
+   "categoryId": "politica-sociedade",
+   "alsoIn": []
+  },
+  {
+   "id": "def20c60b178da5b",
+   "title": "Em carta conjunta, Brasil, Canadá e México defendem soberania cubana",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/em-carta-conjunta-brasil-canada-e-mexico-defendem-soberania-cubana",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-29T12:19:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "1049feefc093ea9b",
+   "title": "Crise de verbas impede atendimento de saúde no leste do Mediterrâneo, diz OMS",
+   "url": "https://news.un.org/feed/view/pt/story/2026/12/1855256",
+   "source": "ONU News",
+   "publishedAt": "2026-12-29T12:00:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "c4e28e244a1403df",
+   "title": "“Decisões de vida ou morte”: chefe da ajuda alerta para crise no Sudão em 2027",
+   "url": "https://news.un.org/feed/view/pt/story/2026/12/1855264",
+   "source": "ONU News",
+   "publishedAt": "2026-12-29T12:00:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "368e4620d856173e",
+   "title": "Militante do MST conta como está Havana após ataque dos EUA",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/militante-do-mst-conta-como-esta-havana-apos-ataque-dos-eua",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-29T11:49:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "9644dd32e0f68ac3",
+   "title": "Cuba: bombardeio de alvos específicos pelos Estados Unidos produziu efeitos globais",
+   "url": "https://theconversation.com/cuba-bombardeio-de-alvos-especificos-pelos-estados-unidos-produziu-efeitos-globais-299664",
+   "source": "The Conversation Brasil",
+   "publishedAt": "2026-12-29T11:12:22.000Z",
+   "categoryId": "ciencia",
+   "alsoIn": []
+  },
+  {
+   "id": "e6a4439776f6fac2",
+   "title": "Ataque dos EUA ao porto de Havana viola a lei internacional",
+   "url": "https://theconversation.com/ataque-dos-eua-ao-porto-de-havana-viola-a-lei-internacional-299672",
+   "source": "The Conversation Brasil",
+   "publishedAt": "2026-12-29T10:57:03.000Z",
+   "categoryId": "ciencia",
+   "alsoIn": []
+  },
+  {
+   "id": "352132e8bc2ee1d9",
+   "title": "Retrospectiva: 2026, o ano dourado do Brasil na Olimpíada de Inverno",
+   "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/retrospectiva-2026-o-ano-dourado-do-brasil-na-olimpiada-de-inverno",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-29T10:31:00.000Z",
+   "categoryId": "esportes",
+   "alsoIn": []
+  },
+  {
+   "id": "579456330df87d9c",
+   "title": "Lula pede reunião do Conselho de Segurança da ONU para tratar de Cuba",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-pede-reuniao-do-conselho-de-seguranca-da-onu-para-tratar-de-cuba",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-29T00:23:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "5da2e3aecea17633",
+   "title": "Entidades de comunicação do Brasil condenam ataques dos EUA a Cuba",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/entidades-de-comunicacao-do-brasil-condenam-ataques-dos-eua-cuba",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-28T23:30:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "ea56bafff755ee33",
+   "title": "Governo propõe avaliação de R$ 547 bilhões em benefícios tributários",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-propoe-avaliacao-de-r-547-bilhoes-em-beneficios-tributarios",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-28T22:58:00.000Z",
+   "categoryId": "economia",
+   "alsoIn": []
+  },
+  {
+   "id": "2e4eb6e7e5118d33",
+   "title": "Ato no Rio cobra estátua em memória a precursor da festa de Réveillon",
+   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ato-no-rio-cobra-estatua-em-memoria-precursor-da-festa-de-reveillon",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-28T22:04:00.000Z",
+   "categoryId": "arte-cultura",
+   "alsoIn": []
+  },
+  {
+   "id": "f162593756919e8f",
+   "title": "Aeroporto Campo de Marte retoma voos comerciais após 90 anos",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aeroporto-campo-de-marte-retoma-voos-comerciais-apos-90-anos",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-28T21:44:00.000Z",
+   "categoryId": "economia",
+   "alsoIn": []
+  },
+  {
+   "id": "2a4f36f7ce8fd75b",
+   "title": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-28T21:08:00.000Z",
+   "categoryId": "economia",
    "alsoIn": []
   },
   {
@@ -30,124 +264,12 @@
    "alsoIn": []
   },
   {
-   "id": "51dd50ab5365b4e5",
-   "title": "Secretário-Geral da ONU condena agressão militar dos EUA contra Cuba",
-   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/secretario-geral-da-onu-condena-agressao-militar-dos-eua-contra-cuba",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-28T19:44:00.000Z",
-   "categoryId": "geopolitica",
-   "alsoIn": []
-  },
-  {
-   "id": "f921df17a3cba094",
-   "title": "Anvisa proíbe bioestimulador de colágeno falsificado",
-   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-bioestimulador-de-colageno-falsificado",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-28T19:16:00.000Z",
-   "alsoIn": []
-  },
-  {
-   "id": "07f481e9115cdbe1",
-   "title": "Comissão aprova criação de programa para valorizar orientadores na residência médica",
-   "url": "https://www.camara.leg.br/noticias/1332436-comissao-aprova-criacao-de-programa-para-valorizar-orientadores-na-residencia-medica",
-   "source": "Agência Câmara",
-   "publishedAt": "2026-12-28T19:04:00.000Z",
-   "categoryId": "politica-sociedade",
-   "alsoIn": []
-  },
-  {
-   "id": "4b072a0cae9b771e",
-   "title": "Demissões na Sabesp após privatização afetam qualidade da água",
-   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/demissoes-na-sabesp-apos-privatizacao-afetam-qualidade-da-agua",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-28T18:57:00.000Z",
-   "alsoIn": []
-  },
-  {
-   "id": "319fe454d5efdcd2",
-   "title": "País terá 953 municípios em alerta para excesso de calor nesta semana",
-   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pais-tera-953-municipios-em-alerta-para-excesso-de-calor-nesta-semana",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-28T18:54:00.000Z",
-   "alsoIn": []
-  },
-  {
-   "id": "d6bfae5bf68a3709",
-   "title": "Anvisa aprova registro de insulina de aplicação semanal",
-   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-aprova-registro-de-insulina-de-aplicacao-semanal",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-28T18:23:00.000Z",
-   "alsoIn": []
-  },
-  {
    "id": "10ef91c4f1469087",
    "title": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-de-inflacao-e-reduz-de-crescimento-economico",
    "source": "Agência Brasil",
    "publishedAt": "2026-12-28T18:13:00.000Z",
    "categoryId": "economia",
-   "alsoIn": []
-  },
-  {
-   "id": "721d1e9849847665",
-   "title": "Lei fixa idade máxima para ingresso nas polícias e nos bombeiros militares",
-   "url": "https://www.camara.leg.br/noticias/1332844-lei-fixa-idade-maxima-para-ingresso-nas-policias-e-nos-bombeiros-militares",
-   "source": "Agência Câmara",
-   "publishedAt": "2026-12-28T18:02:00.000Z",
-   "categoryId": "politica-sociedade",
-   "alsoIn": []
-  },
-  {
-   "id": "cf19273bb9a374d9",
-   "title": "Cubanos tentam manter rotina após ataque do Estados Unidos",
-   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cubanos-tentam-manter-rotina-apos-ataque-do-estados-unidos",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-28T17:47:00.000Z",
-   "categoryId": "geopolitica",
-   "alsoIn": []
-  },
-  {
-   "id": "81ab50545490e3a1",
-   "title": "Manifestantes em São Paulo condenam ataques dos EUA a Cuba",
-   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/manifestantes-em-sao-paulo-condenam-ataque-dos-eua-cuba",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-28T17:37:00.000Z",
-   "categoryId": "geopolitica",
-   "alsoIn": []
-  },
-  {
-   "id": "30954685dae03b20",
-   "title": "Hugo Motta condena ataques dos Estados Unidos contra Cuba e defende solução pacífica",
-   "url": "https://www.camara.leg.br/noticias/1332856-hugo-motta-condena-ataques-dos-estados-unidos-contra-cuba-e-defende-solucao-pacifica",
-   "source": "Agência Câmara",
-   "publishedAt": "2026-12-28T17:28:00.000Z",
-   "categoryId": "politica-sociedade",
-   "alsoIn": []
-  },
-  {
-   "id": "b6e3db3487cc9c3f",
-   "title": "Comissão aprova exigência de socorristas em casas de shows e estabelecimentos de grande circulação",
-   "url": "https://www.camara.leg.br/noticias/1332507-comissao-aprova-exigencia-de-socorristas-em-casas-de-shows-e-estabelecimentos-de-grande-circulacao",
-   "source": "Agência Câmara",
-   "publishedAt": "2026-12-28T17:15:00.000Z",
-   "categoryId": "politica-sociedade",
-   "alsoIn": []
-  },
-  {
-   "id": "a5d2dec456e1fbc9",
-   "title": "Moraes nega redução de pena ao ex-deputado Daniel Silveira",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-reducao-de-pena-ao-ex-deputado-daniel-silveira",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-28T16:45:00.000Z",
-   "alsoIn": []
-  },
-  {
-   "id": "36145e2b6b10565d",
-   "title": "Trump diz que Cuba é ameaça e promete devastação caso haja retaliação",
-   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-diz-que-cuba-e-ameaca-e-promete-devastacao-caso-haja-retaliacao",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-28T16:31:00.000Z",
-   "categoryId": "geopolitica",
    "alsoIn": []
   },
   {
@@ -169,30 +291,12 @@
    "alsoIn": []
   },
   {
-   "id": "313c4ceacef021cc",
-   "title": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-28T15:27:00.000Z",
-   "categoryId": "economia",
-   "alsoIn": []
-  },
-  {
    "id": "e5dba2d932361ddb",
    "title": "Quando falta água, terra não basta: o papel da falta de infraestrutura na crise hídrica no Cerrado",
    "url": "https://theconversation.com/quando-falta-agua-terra-nao-basta-o-papel-da-falta-de-infraestrutura-na-crise-hidrica-no-cerrado-298581",
    "source": "The Conversation Brasil",
    "publishedAt": "2026-12-28T15:12:26.000Z",
    "categoryId": "ciencia",
-   "alsoIn": []
-  },
-  {
-   "id": "a3d78789b2c8c563",
-   "title": "Cuba rompe relações diplomáticas com os EUA e pede ação da ONU",
-   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cuba-rompe-relacoes-diplomaticas-com-os-eua-e-pede-acao-da-onu",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-28T15:00:00.000Z",
-   "categoryId": "geopolitica",
    "alsoIn": []
   },
   {
@@ -210,24 +314,6 @@
    "url": "https://theconversation.com/sou-jovem-devo-me-preocupar-com-a-doenca-de-alzheimer-299528",
    "source": "The Conversation Brasil",
    "publishedAt": "2026-12-28T14:45:16.000Z",
-   "categoryId": "ciencia",
-   "alsoIn": []
-  },
-  {
-   "id": "37ea42e1e48b15e4",
-   "title": "Da folha aos satélites: IA é treinada para analisar manguezais com contaminação por petróleo",
-   "url": "https://theconversation.com/da-folha-aos-satelites-ia-e-treinada-para-analisar-manguezais-com-contaminacao-por-petroleo-299054",
-   "source": "The Conversation Brasil",
-   "publishedAt": "2026-12-28T13:53:36.000Z",
-   "categoryId": "ciencia",
-   "alsoIn": []
-  },
-  {
-   "id": "aafbdeb3c53f79e8",
-   "title": "Para onde a IA vai em 2027? As tendências que podem marcar o ano que se aproxima",
-   "url": "https://theconversation.com/para-onde-a-ia-vai-em-2027-as-tendencias-que-podem-marcar-o-ano-que-se-aproxima-299517",
-   "source": "The Conversation Brasil",
-   "publishedAt": "2026-12-28T13:48:46.000Z",
    "categoryId": "ciencia",
    "alsoIn": []
   },
@@ -259,48 +345,12 @@
    "alsoIn": []
   },
   {
-   "id": "17e6376894f9ae0f",
-   "title": "ONU leva apoio ao Equador após chuvas que mataram mais de 100",
-   "url": "https://news.un.org/feed/view/pt/story/2026/12/1855250",
-   "source": "ONU News",
-   "publishedAt": "2026-12-28T12:00:00.000Z",
-   "categoryId": "geopolitica",
-   "alsoIn": []
-  },
-  {
-   "id": "dfeec4f7750bacee",
-   "title": "Escalada do conflito no Sudão leva milhares a fugir no sudeste",
-   "url": "https://news.un.org/feed/view/pt/story/2026/12/1855248",
-   "source": "ONU News",
-   "publishedAt": "2026-12-28T12:00:00.000Z",
-   "categoryId": "geopolitica",
-   "alsoIn": []
-  },
-  {
    "id": "b98b12809a39bf5a",
    "title": "Retrospectiva: Palmeiras sobressai na temporada e seleção decepciona",
    "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/retrospectiva-palmeiras-sobressai-na-temporada-e-selecao-decepciona",
    "source": "Agência Brasil",
    "publishedAt": "2026-12-28T10:31:00.000Z",
    "categoryId": "esportes",
-   "alsoIn": []
-  },
-  {
-   "id": "70c4317399247b4c",
-   "title": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-27T18:24:00.000Z",
-   "categoryId": "economia",
-   "alsoIn": []
-  },
-  {
-   "id": "a8cc2ee3f0e9bb34",
-   "title": "Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-anuncia-pacote-de-apoio-vitimas-das-chuvas-em-ms",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-27T14:00:00.000Z",
-   "categoryId": "economia",
    "alsoIn": []
   },
   {
@@ -311,76 +361,49 @@
    "publishedAt": "2026-12-26T19:04:00.000Z",
    "categoryId": "esportes",
    "alsoIn": []
-  },
-  {
-   "id": "492be99bb87f12c4",
-   "title": "Programação leva público ao Museu da Imagem e do Som no Rio",
-   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/programacao-diversa-leva-publico-ao-museu-da-imagem-e-do-som-no-rio",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-26T17:37:00.000Z",
-   "categoryId": "arte-cultura",
-   "alsoIn": []
-  },
-  {
-   "id": "e7044c430eee959a",
-   "title": "Exposição no Rio traz a história de quilombos do Pará e do Maranhão",
-   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-no-rio-traz-historia-de-quilombos-do-para-e-do-maranhao",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-25T20:24:00.000Z",
-   "categoryId": "arte-cultura",
-   "alsoIn": []
-  },
-  {
-   "id": "193fa2d5309e9e0f",
-   "title": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-25T20:05:00.000Z",
-   "categoryId": "economia",
-   "alsoIn": []
   }
  ],
  "trends": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "method": "Páginas da Wikipédia em português lidas pelo menos 3 vezes mais que na média dos 7 dias anteriores. Mede curiosidade, não importância.",
   "source": "Wikimedia, estatísticas públicas de acesso",
   "sourceUrl": "https://pageviews.wmcloud.org/topviews/?project=pt.wikipedia.org",
   "items": [
    {
-    "title": "Rogério Márcico",
-    "url": "https://pt.wikipedia.org/wiki/Rog%C3%A9rio_M%C3%A1rcico",
-    "views": 8864,
-    "ratio": 12.5
+    "title": "Cuba",
+    "url": "https://pt.wikipedia.org/wiki/Cuba",
+    "views": 18611,
+    "ratio": 16.3
    },
    {
-    "title": "Freddie Mercury",
-    "url": "https://pt.wikipedia.org/wiki/Freddie_Mercury",
-    "views": 6890,
-    "ratio": 15
+    "title": "Miguel Díaz-Canel",
+    "url": "https://pt.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel",
+    "views": 12330,
+    "ratio": 19.3
+   },
+   {
+    "title": "Marco Rubio",
+    "url": "https://pt.wikipedia.org/wiki/Marco_Rubio",
+    "views": 8552,
+    "ratio": 20.6
+   },
+   {
+    "title": "Fidel Castro",
+    "url": "https://pt.wikipedia.org/wiki/Fidel_Castro",
+    "views": 7779,
+    "ratio": 17.2
+   },
+   {
+    "title": "Che Guevara",
+    "url": "https://pt.wikipedia.org/wiki/Che_Guevara",
+    "views": 5950,
+    "ratio": 8.7
    },
    {
     "title": "Hytalo Santos",
     "url": "https://pt.wikipedia.org/wiki/Hytalo_Santos",
-    "views": 5539,
-    "ratio": 18.5
-   },
-   {
-    "title": "Dominic McLaughlin",
-    "url": "https://pt.wikipedia.org/wiki/Dominic_McLaughlin",
-    "views": 5223,
-    "ratio": 3.1
-   },
-   {
-    "title": "Titãs (banda)",
-    "url": "https://pt.wikipedia.org/wiki/Tit%C3%A3s_(banda)",
-    "views": 4094,
-    "ratio": 13.6
-   },
-   {
-    "title": "Tony Bellotto",
-    "url": "https://pt.wikipedia.org/wiki/Tony_Bellotto",
-    "views": 3789,
-    "ratio": 12.6
+    "views": 4523,
+    "ratio": 5.7
    }
   ]
  },
