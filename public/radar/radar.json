@@ -1,104 +1,296 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-29T17:15:25.385Z",
+ "generatedAt": "2026-12-30T20:20:57.852Z",
  "items": [
   {
-   "id": "4feba3b7c797cdcf",
-   "title": "Comissão de Constituição e Justiça aprova programa de certificação do artesanato brasileiro",
-   "url": "https://www.camara.leg.br/noticias/1332975-comissao-de-constituicao-e-justica-aprova-programa-de-certificacao-do-artesanato-brasileiro",
+   "id": "4b85db0a1b5459ce",
+   "title": "Nova lei garante assistência integral pelo SUS a vítimas de queimaduras",
+   "url": "https://www.camara.leg.br/noticias/1333235-nova-lei-garante-assistencia-integral-pelo-sus-a-vitimas-de-queimaduras",
    "source": "Agência Câmara",
-   "publishedAt": "2026-12-29T16:41:00.000Z",
+   "publishedAt": "2026-12-30T20:02:00.000Z",
    "categoryId": "politica-sociedade",
    "alsoIn": []
   },
   {
-   "id": "57f0eb5388fec913",
-   "title": "IGP-M desacelera para 0,43% em dezembro e fecha o ano em 6,73%",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/igp-m-desacelera-para-043-em-dezembro-e-fecha-o-ano-em-673",
+   "id": "bc5d0def1b1843ee",
+   "title": "Dívida pública federal sobre 1,82% em novembro e vai a R$ 9,67 tri",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/divida-publica-federal-sobre-182-em-novembro-e-vai-r-967-tri",
    "source": "Agência Brasil",
-   "publishedAt": "2026-12-29T16:25:00.000Z",
+   "publishedAt": "2026-12-30T19:51:00.000Z",
    "categoryId": "economia",
    "alsoIn": []
   },
   {
-   "id": "1800a5ca7af19fb8",
-   "title": "Comissão aprova projeto que exige detalhamento de gastos orçamentários com crianças e adolescentes",
-   "url": "https://www.camara.leg.br/noticias/1333127-comissao-aprova-projeto-que-exige-detalhamento-de-gastos-orcamentarios-com-criancas-e-adolescentes",
+   "id": "004c0246f1ed1324",
+   "title": "Formação da base aliada será decisiva para as votações na Câmara e no Senado",
+   "url": "https://www.camara.leg.br/noticias/1333492-formacao-da-base-aliada-sera-decisiva-para-as-votacoes-na-camara-e-no-senado",
    "source": "Agência Câmara",
-   "publishedAt": "2026-12-29T15:39:00.000Z",
+   "publishedAt": "2026-12-30T19:50:00.000Z",
    "categoryId": "politica-sociedade",
    "alsoIn": []
   },
   {
-   "id": "dd6040ee6e9504d2",
-   "title": "Governo veta projeto que proíbe alterações no texto da Bíblia",
-   "url": "https://www.camara.leg.br/noticias/1333035-governo-veta-projeto-que-proibe-alteracoes-no-texto-da-biblia",
+   "id": "5395ef8c832c7b44",
+   "title": "Orçamento de 2027 limita espaço para prioridades do novo governo",
+   "url": "https://www.camara.leg.br/noticias/1332327-orcamento-de-2027-limita-espaco-para-prioridades-do-novo-governo",
    "source": "Agência Câmara",
-   "publishedAt": "2026-12-29T15:26:00.000Z",
+   "publishedAt": "2026-12-30T19:27:00.000Z",
    "categoryId": "politica-sociedade",
    "alsoIn": []
   },
   {
-   "id": "c3275ccc7ef4238b",
-   "title": "TCDF: Gilmar Mendes pede explicação sobre pagamento de penduricalhos",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tcdf-gilmar-mendes-pede-explicacao-sobre-pagamento-de-penduricalhos",
+   "id": "664071ce8301f08f",
+   "title": "Moraes nega aplicação da Lei da Dosimetria e mantém pena de Bolsonaro",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-aplicacao-da-lei-da-dosimetria-e-mantem-pena-de-bolsonaro",
    "source": "Agência Brasil",
-   "publishedAt": "2026-12-29T15:23:00.000Z",
+   "publishedAt": "2026-12-30T18:48:00.000Z",
    "alsoIn": []
   },
   {
-   "id": "eeaaaac2f00646f7",
-   "title": "Gabaritos da reaplicação do Enem estão disponíveis; veja como acessar",
-   "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/gabaritos-da-reaplicacao-do-enem-estao-disponiveis-veja-como-acessar",
+   "id": "bdc016f6d650d21f",
+   "title": "Governo cassa aposentadoria de Silvinei Vasques, condenado pelo STF",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/governo-cassa-aposentadoria-de-silvinei-vasques",
    "source": "Agência Brasil",
-   "publishedAt": "2026-12-29T15:09:00.000Z",
+   "publishedAt": "2026-12-30T18:31:00.000Z",
    "alsoIn": []
   },
   {
-   "id": "8c6d6eb73607d2c7",
-   "title": "ONU alerta para aumento de ataques contra pessoas LGBTQIA+ no mundo",
-   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/onu-alerta-para-aumento-de-ataques-contra-pessoas-lgbtq-no-mundo",
+   "id": "37230c262c9b78de",
+   "title": "Tempo seco aumenta alertas de baixa umidade e calor no país",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/tempo-seco-aumenta-alertas-de-baixa-umidade-e-calor-no-pais",
    "source": "Agência Brasil",
-   "publishedAt": "2026-12-29T14:23:00.000Z",
+   "publishedAt": "2026-12-30T18:30:00.000Z",
+   "alsoIn": []
+  },
+  {
+   "id": "468a59960bb08efd",
+   "title": "Mudança de horário da São Silvestre vai favorecer muito, diz corredora",
+   "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/mudanca-de-horario-da-sao-silvestre-vai-favorecer-muito-diz-corredora",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-30T18:29:00.000Z",
+   "categoryId": "esportes",
+   "alsoIn": []
+  },
+  {
+   "id": "cd867a8aef470a35",
+   "title": "Prorrogada isenção de taxa de navegação de carga no Norte e Nordeste",
+   "url": "https://www.camara.leg.br/noticias/1333303-prorrogada-isencao-de-taxa-de-navegacao-de-carga-no-norte-e-nordeste",
+   "source": "Agência Câmara",
+   "publishedAt": "2026-12-30T18:19:00.000Z",
+   "categoryId": "politica-sociedade",
+   "alsoIn": []
+  },
+  {
+   "id": "2ad98812703ea6ae",
+   "title": "Nova lei garante fala da defesa no julgamento de habeas corpus",
+   "url": "https://www.camara.leg.br/noticias/1333314-nova-lei-garante-fala-da-defesa-no-julgamento-de-habeas-corpus",
+   "source": "Agência Câmara",
+   "publishedAt": "2026-12-30T18:18:00.000Z",
+   "categoryId": "politica-sociedade",
+   "alsoIn": []
+  },
+  {
+   "id": "871d59b0dcb5fd1d",
+   "title": "Ligue 180: orientações contra violência mais que dobram em dezembro",
+   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ligue-180-orientacoes-contra-violencia-mais-que-dobram-em-dezembro",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-30T17:49:00.000Z",
+   "alsoIn": []
+  },
+  {
+   "id": "96b7199925a9be0a",
+   "title": "EBC terá programação especial para cobertura da posse e de shows",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ebc-tera-programacao-especial-para-cobertura-da-posse-e-de-shows",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-30T17:26:00.000Z",
+   "alsoIn": []
+  },
+  {
+   "id": "26af3f856709dbda",
+   "title": "Marinho: cenário externo e tarifaço dos EUA afetaram emprego no Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/marinho-cenario-externo-e-tarifaco-dos-eua-afetaram-emprego-no-brasil",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-30T17:04:00.000Z",
+   "categoryId": "economia",
+   "alsoIn": []
+  },
+  {
+   "id": "c14416981aa44e6b",
+   "title": "Fecomércio espera solução para falta de energia no Rio",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/fecomercio-espera-solucao-para-falta-de-energia-no-rio",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-30T16:55:00.000Z",
+   "alsoIn": []
+  },
+  {
+   "id": "7f43ba31d554c40f",
+   "title": "Sem luz e sem combustível, Cuba é mesmo uma ameaça aos Estados Unidos?",
+   "url": "https://theconversation.com/sem-luz-e-sem-combustivel-cuba-e-mesmo-uma-ameaca-aos-estados-unidos-299695",
+   "source": "The Conversation Brasil",
+   "publishedAt": "2026-12-30T16:29:31.000Z",
+   "categoryId": "ciencia",
+   "alsoIn": []
+  },
+  {
+   "id": "fc5f16dd428256ce",
+   "title": "BC abre concurso e adota medida que amplia participação feminina",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-abre-concurso-e-adota-medida-que-amplia-participacao-feminina",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-30T16:15:00.000Z",
+   "categoryId": "economia",
+   "alsoIn": []
+  },
+  {
+   "id": "be5f534588659bbe",
+   "title": "Lei garante Bolsa Família a trabalhador rural contratado por safra",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-garante-bolsa-familia-trabalhador-rural-contratado-por-safra",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-30T15:54:00.000Z",
+   "categoryId": "economia",
+   "alsoIn": []
+  },
+  {
+   "id": "95d691c8d32840fe",
+   "title": "Brasil perde 12 mil empregos em novembro; saldo do ano é positivo",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-30T15:08:00.000Z",
+   "categoryId": "economia",
+   "alsoIn": []
+  },
+  {
+   "id": "6320e2c8aa665452",
+   "title": "Eleições de 2026 foram marcadas pelo antagonismo entre identidades",
+   "url": "https://theconversation.com/eleicoes-de-2026-foram-marcadas-pelo-antagonismo-entre-identidades-298707",
+   "source": "The Conversation Brasil",
+   "publishedAt": "2026-12-30T13:32:08.000Z",
+   "categoryId": "ciencia",
+   "alsoIn": []
+  },
+  {
+   "id": "dfa98897fe72787a",
+   "title": "Corpo de goleiro do Santos é encontrado após acidente em Búzios",
+   "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/corpo-de-goleiro-do-santos-e-encontrado-apos-acidente-em-buzios",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-30T12:47:00.000Z",
+   "categoryId": "esportes",
+   "alsoIn": []
+  },
+  {
+   "id": "8d234dda929370a1",
+   "title": "Papa Leão XIV pede diálogo urgente entre EUA e Cuba",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-leao-xiv-pede-dialogo-urgente-entre-eua-e-cuba",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-30T12:28:00.000Z",
    "categoryId": "geopolitica",
-   "alsoIn": [
-    {
-     "source": "ONU News",
-     "url": "https://news.un.org/feed/view/pt/story/2026/12/1855261"
-    }
-   ]
-  },
-  {
-   "id": "b456f480a6b6d9d6",
-   "title": "Ministério reforça combate em áreas que levam fumaça a Santarém",
-   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ministerio-reforca-combate-em-areas-que-levam-fumaca-santarem",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-29T14:20:00.000Z",
    "alsoIn": []
   },
   {
-   "id": "f54679c95f3e62eb",
-   "title": "Lei cria símbolo nacional de acessibilidade para pessoas com visão monocular",
-   "url": "https://www.camara.leg.br/noticias/1332773-lei-cria-simbolo-nacional-de-acessibilidade-para-pessoas-com-visao-monocular",
-   "source": "Agência Câmara",
-   "publishedAt": "2026-12-29T14:03:00.000Z",
-   "categoryId": "politica-sociedade",
+   "id": "499af05ade251b89",
+   "title": "TV Brasil celebra 2027 com shows exclusivos do Trem do Samba",
+   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-celebra-2027-com-shows-exclusivos-do-trem-do-samba",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-30T12:00:00.000Z",
+   "categoryId": "arte-cultura",
    "alsoIn": []
   },
   {
-   "id": "15c9198c90b19a80",
-   "title": "Anvisa determina recolhimento de lote de água Indaiá",
-   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/anvisa-determina-recolhimento-de-lote-de-agua-indaia",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-29T13:52:00.000Z",
+   "id": "77b204d2c2b3d7e9",
+   "title": "OMS alerta para “ameaça invisível” da fumaça dentro de casa que mata milhões",
+   "url": "https://news.un.org/feed/view/pt/story/2026/12/1855274",
+   "source": "ONU News",
+   "publishedAt": "2026-12-30T12:00:00.000Z",
+   "categoryId": "geopolitica",
    "alsoIn": []
   },
   {
-   "id": "1c71edabe2d23a4f",
-   "title": "Deputada eleita Anielle Franco denuncia ameaça de morte à PF",
-   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/deputada-eleita-anielle-franco-denuncia-ameaca-de-morte-pf",
+   "id": "a23e21d3aa527ea2",
+   "title": "Unicef: após cheias no Equador, crianças correm risco de doenças",
+   "url": "https://news.un.org/feed/view/pt/story/2026/12/1855272",
+   "source": "ONU News",
+   "publishedAt": "2026-12-30T12:00:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "7e43e42f8244a026",
+   "title": "Países lusófonos são pontes contra agravamento de conflitos no mundo, diz Guterres",
+   "url": "https://news.un.org/feed/view/pt/story/2026/12/1855270",
+   "source": "ONU News",
+   "publishedAt": "2026-12-30T12:00:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "d210524c998133a8",
+   "title": "LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lci-e-lca-passam-pagar-ir-de-5-em-2027-veja-o-que-muda",
    "source": "Agência Brasil",
-   "publishedAt": "2026-12-29T13:46:00.000Z",
+   "publishedAt": "2026-12-30T11:06:00.000Z",
+   "categoryId": "economia",
+   "alsoIn": []
+  },
+  {
+   "id": "9cdee9ec50e19a6c",
+   "title": "Futebol feminino: 2026 foi de novos protagonistas e seleção irregular",
+   "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/futebol-feminino-2026-foi-de-novos-protagonistas-e-selecao-irregular",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-30T10:31:00.000Z",
+   "categoryId": "esportes",
+   "alsoIn": []
+  },
+  {
+   "id": "2b87e9411b74a7e1",
+   "title": "Lula telefona para presidente de Cuba e presta solidariedade",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-telefona-para-presidente-de-cuba-e-presta-solidariedade",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-30T00:17:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "1fb436aacdef567f",
+   "title": "Justificativa dos EUA para atacar Cuba é ficção, diz Brasil na ONU",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/justificativa-dos-eua-para-atacar-cuba-e-ficcao-diz-brasil-na-onu",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-29T21:39:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "93a64d13e604e2de",
+   "title": "ONU: Cuba defende socialismo e acusa EUA de ameaçarem a América Latina",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/onu-cuba-defende-socialismo-e-acusa-eua-de-ameacarem-america-latina",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-29T20:29:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "32b57c45c7f57525",
+   "title": "São Paulo: termômetros devem marcar 21 °C no início da São Silvestre",
+   "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/sao-paulo-termometros-devem-marcar-21c-no-inicio-da-sao-silvestre",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-29T18:51:00.000Z",
+   "categoryId": "esportes",
+   "alsoIn": []
+  },
+  {
+   "id": "15b94b954b4e32b0",
+   "title": "Na ONU, potências globais questionam agressão dos EUA contra Cuba",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/na-onu-potencias-globais-questionam-agressao-dos-eua-contra-cuba",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-29T18:42:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "b42b0376c3e71231",
+   "title": "Seleção brasileira abre 2027 com amistosos contra Polônia e Suécia",
+   "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/selecao-brasileira-abre-2027-com-amistosos-contra-polonia-e-suecia",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-29T17:34:00.000Z",
+   "categoryId": "esportes",
    "alsoIn": []
   },
   {
@@ -111,38 +303,11 @@
    "alsoIn": []
   },
   {
-   "id": "514b352ce7798e76",
-   "title": "Desemprego cai para 5%, menor taxa desde 2012",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desemprego-cai-para-5-menor-taxa-desde-2012",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-29T13:17:00.000Z",
-   "categoryId": "economia",
-   "alsoIn": []
-  },
-  {
-   "id": "a4d37fa15dfd803d",
-   "title": "Ataque a Cuba ameaça todos, diz Assembleia Internacional dos Povos",
-   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/ataque-cuba-ameaca-todos-diz-assembleia-internacional-dos-povos",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-29T12:51:00.000Z",
-   "categoryId": "geopolitica",
-   "alsoIn": []
-  },
-  {
-   "id": "3790298ba1f7d922",
-   "title": "Comissão aprova projeto que criminaliza conteúdo sexual criado por IA sem autorização",
-   "url": "https://www.camara.leg.br/noticias/1332967-comissao-aprova-projeto-que-criminaliza-conteudo-sexual-criado-por-ia-sem-autorizacao",
-   "source": "Agência Câmara",
-   "publishedAt": "2026-12-29T12:51:00.000Z",
-   "categoryId": "politica-sociedade",
-   "alsoIn": []
-  },
-  {
-   "id": "def20c60b178da5b",
-   "title": "Em carta conjunta, Brasil, Canadá e México defendem soberania cubana",
-   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/em-carta-conjunta-brasil-canada-e-mexico-defendem-soberania-cubana",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-29T12:19:00.000Z",
+   "id": "31e57c4ca2062a18",
+   "title": "Chefe da ONU diz que \"força da lei\" deve prevalecer na crise entre EUA e Cuba",
+   "url": "https://news.un.org/feed/view/pt/story/2026/12/1855266",
+   "source": "ONU News",
+   "publishedAt": "2026-12-29T12:00:00.000Z",
    "categoryId": "geopolitica",
    "alsoIn": []
   },
@@ -161,15 +326,6 @@
    "url": "https://news.un.org/feed/view/pt/story/2026/12/1855264",
    "source": "ONU News",
    "publishedAt": "2026-12-29T12:00:00.000Z",
-   "categoryId": "geopolitica",
-   "alsoIn": []
-  },
-  {
-   "id": "368e4620d856173e",
-   "title": "Militante do MST conta como está Havana após ataque dos EUA",
-   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/militante-do-mst-conta-como-esta-havana-apos-ataque-dos-eua",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-29T11:49:00.000Z",
    "categoryId": "geopolitica",
    "alsoIn": []
   },
@@ -199,211 +355,49 @@
    "publishedAt": "2026-12-29T10:31:00.000Z",
    "categoryId": "esportes",
    "alsoIn": []
-  },
-  {
-   "id": "579456330df87d9c",
-   "title": "Lula pede reunião do Conselho de Segurança da ONU para tratar de Cuba",
-   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-pede-reuniao-do-conselho-de-seguranca-da-onu-para-tratar-de-cuba",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-29T00:23:00.000Z",
-   "categoryId": "geopolitica",
-   "alsoIn": []
-  },
-  {
-   "id": "5da2e3aecea17633",
-   "title": "Entidades de comunicação do Brasil condenam ataques dos EUA a Cuba",
-   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/entidades-de-comunicacao-do-brasil-condenam-ataques-dos-eua-cuba",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-28T23:30:00.000Z",
-   "categoryId": "geopolitica",
-   "alsoIn": []
-  },
-  {
-   "id": "ea56bafff755ee33",
-   "title": "Governo propõe avaliação de R$ 547 bilhões em benefícios tributários",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-propoe-avaliacao-de-r-547-bilhoes-em-beneficios-tributarios",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-28T22:58:00.000Z",
-   "categoryId": "economia",
-   "alsoIn": []
-  },
-  {
-   "id": "2e4eb6e7e5118d33",
-   "title": "Ato no Rio cobra estátua em memória a precursor da festa de Réveillon",
-   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ato-no-rio-cobra-estatua-em-memoria-precursor-da-festa-de-reveillon",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-28T22:04:00.000Z",
-   "categoryId": "arte-cultura",
-   "alsoIn": []
-  },
-  {
-   "id": "f162593756919e8f",
-   "title": "Aeroporto Campo de Marte retoma voos comerciais após 90 anos",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aeroporto-campo-de-marte-retoma-voos-comerciais-apos-90-anos",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-28T21:44:00.000Z",
-   "categoryId": "economia",
-   "alsoIn": []
-  },
-  {
-   "id": "2a4f36f7ce8fd75b",
-   "title": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-28T21:08:00.000Z",
-   "categoryId": "economia",
-   "alsoIn": []
-  },
-  {
-   "id": "314919a80b35e7d3",
-   "title": "São Silvestre antecipa largada por causa do calor; veja novos horários",
-   "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/sao-silvestre-antecipa-largada-por-causa-do-calor-veja-novos-horarios",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-28T19:47:00.000Z",
-   "categoryId": "esportes",
-   "alsoIn": []
-  },
-  {
-   "id": "10ef91c4f1469087",
-   "title": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-de-inflacao-e-reduz-de-crescimento-economico",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-28T18:13:00.000Z",
-   "categoryId": "economia",
-   "alsoIn": []
-  },
-  {
-   "id": "f076c1bbba46bd9a",
-   "title": "Por que os EUA atacaram Cuba, e o que acontece agora?",
-   "url": "https://theconversation.com/por-que-os-eua-atacaram-cuba-e-o-que-acontece-agora-299658",
-   "source": "The Conversation Brasil",
-   "publishedAt": "2026-12-28T16:24:03.000Z",
-   "categoryId": "ciencia",
-   "alsoIn": []
-  },
-  {
-   "id": "476872e0b9b9fa3d",
-   "title": "Em meio a calor, CBAt pede que São Silvestre inicie duas horas antes",
-   "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/em-meio-calor-cbat-pede-que-sao-silvestre-inicie-duas-horas-antes",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-28T16:10:00.000Z",
-   "categoryId": "esportes",
-   "alsoIn": []
-  },
-  {
-   "id": "e5dba2d932361ddb",
-   "title": "Quando falta água, terra não basta: o papel da falta de infraestrutura na crise hídrica no Cerrado",
-   "url": "https://theconversation.com/quando-falta-agua-terra-nao-basta-o-papel-da-falta-de-infraestrutura-na-crise-hidrica-no-cerrado-298581",
-   "source": "The Conversation Brasil",
-   "publishedAt": "2026-12-28T15:12:26.000Z",
-   "categoryId": "ciencia",
-   "alsoIn": []
-  },
-  {
-   "id": "3f74613866621397",
-   "title": "O que significa a IA ser consciente? Uma filósofa que estuda ética da IA explica",
-   "url": "https://theconversation.com/o-que-significa-a-ia-ser-consciente-uma-filosofa-que-estuda-etica-da-ia-explica-299237",
-   "source": "The Conversation Brasil",
-   "publishedAt": "2026-12-28T14:48:45.000Z",
-   "categoryId": "ciencia",
-   "alsoIn": []
-  },
-  {
-   "id": "86f91b5348a5a024",
-   "title": "Sou jovem, devo me preocupar com a doença de Alzheimer?",
-   "url": "https://theconversation.com/sou-jovem-devo-me-preocupar-com-a-doenca-de-alzheimer-299528",
-   "source": "The Conversation Brasil",
-   "publishedAt": "2026-12-28T14:45:16.000Z",
-   "categoryId": "ciencia",
-   "alsoIn": []
-  },
-  {
-   "id": "4525f856a8cf7c21",
-   "title": "Líder da ONU condena ataque a Cuba e diz que mundo não pode ter mais um conflito",
-   "url": "https://news.un.org/feed/view/pt/story/2026/12/1855260",
-   "source": "ONU News",
-   "publishedAt": "2026-12-28T12:00:00.000Z",
-   "categoryId": "geopolitica",
-   "alsoIn": []
-  },
-  {
-   "id": "315e9b3ef0a370f8",
-   "title": "ONU: Guerra no Sudão cruza fronteiras e pode refletir-se no Chifre da África",
-   "url": "https://news.un.org/feed/view/pt/story/2026/12/1855255",
-   "source": "ONU News",
-   "publishedAt": "2026-12-28T12:00:00.000Z",
-   "categoryId": "geopolitica",
-   "alsoIn": []
-  },
-  {
-   "id": "9ace5f570bc36f8d",
-   "title": "Escassez de areia para construção pode travar o desenvolvimento, diz relatório",
-   "url": "https://news.un.org/feed/view/pt/story/2026/12/1855253",
-   "source": "ONU News",
-   "publishedAt": "2026-12-28T12:00:00.000Z",
-   "categoryId": "geopolitica",
-   "alsoIn": []
-  },
-  {
-   "id": "b98b12809a39bf5a",
-   "title": "Retrospectiva: Palmeiras sobressai na temporada e seleção decepciona",
-   "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/retrospectiva-palmeiras-sobressai-na-temporada-e-selecao-decepciona",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-28T10:31:00.000Z",
-   "categoryId": "esportes",
-   "alsoIn": []
-  },
-  {
-   "id": "b9209a52d16d96c2",
-   "title": "Palmeirenses Gómez e Flaco disputam Rei da America com Messi e Paredes",
-   "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeirenses-gomez-e-flaco-disputam-rei-da-america-com-messi-e-paredes",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-26T19:04:00.000Z",
-   "categoryId": "esportes",
-   "alsoIn": []
   }
  ],
  "trends": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "method": "Páginas da Wikipédia em português lidas pelo menos 3 vezes mais que na média dos 7 dias anteriores. Mede curiosidade, não importância.",
   "source": "Wikimedia, estatísticas públicas de acesso",
   "sourceUrl": "https://pageviews.wmcloud.org/topviews/?project=pt.wikipedia.org",
   "items": [
    {
-    "title": "Cuba",
-    "url": "https://pt.wikipedia.org/wiki/Cuba",
-    "views": 18611,
-    "ratio": 16.3
-   },
-   {
-    "title": "Miguel Díaz-Canel",
-    "url": "https://pt.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel",
-    "views": 12330,
-    "ratio": 19.3
-   },
-   {
-    "title": "Marco Rubio",
-    "url": "https://pt.wikipedia.org/wiki/Marco_Rubio",
-    "views": 8552,
-    "ratio": 20.6
-   },
-   {
     "title": "Fidel Castro",
     "url": "https://pt.wikipedia.org/wiki/Fidel_Castro",
-    "views": 7779,
-    "ratio": 17.2
+    "views": 9657,
+    "ratio": 6.5
    },
    {
     "title": "Che Guevara",
     "url": "https://pt.wikipedia.org/wiki/Che_Guevara",
-    "views": 5950,
-    "ratio": 8.7
+    "views": 7832,
+    "ratio": 5.4
+   },
+   {
+    "title": "Miguel Díaz-Canel",
+    "url": "https://pt.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel",
+    "views": 7281,
+    "ratio": 3.2
    },
    {
     "title": "Hytalo Santos",
     "url": "https://pt.wikipedia.org/wiki/Hytalo_Santos",
-    "views": 4523,
-    "ratio": 5.7
+    "views": 6083,
+    "ratio": 4.2
+   },
+   {
+    "title": "Marco Rubio",
+    "url": "https://pt.wikipedia.org/wiki/Marco_Rubio",
+    "views": 4961,
+    "ratio": 3.2
+   },
+   {
+    "title": "007 - Sem Tempo para Morrer",
+    "url": "https://pt.wikipedia.org/wiki/007_-_Sem_Tempo_para_Morrer",
+    "views": 3319,
+    "ratio": 11.1
    }
   ]
  },
