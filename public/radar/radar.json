@@ -1,30 +1,117 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-31T17:10:56.743Z",
+ "generatedAt": "2027-01-01T17:23:30.581Z",
  "items": [
   {
-   "id": "b0c2230a6ec2ace6",
-   "title": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta",
+   "id": "e62ca2040f464a53",
+   "title": "Rio inicia 2027 com 40 mil casas sem energia e temperatura de 40ºC",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/rio-inicia-2027-com-40-mil-casas-sem-energia-e-temperatura-de-40oc",
    "source": "Agência Brasil",
-   "publishedAt": "2026-12-31T17:06:00.000Z",
+   "publishedAt": "2027-01-01T16:00:00.000Z",
+   "alsoIn": []
+  },
+  {
+   "id": "5a40f6422e9a4870",
+   "title": "Janeiro terá chuvas acima da média no Nordeste e em áreas do Sudeste",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2027-01/janeiro-tera-chuvas-acima-da-media-no-nordeste-e-em-areas-do-sudeste",
+   "source": "Agência Brasil",
+   "publishedAt": "2027-01-01T15:30:00.000Z",
+   "alsoIn": []
+  },
+  {
+   "id": "d0540389423abbfe",
+   "title": "Cartões de crédito terão novas regras a partir de janeiro",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cartoes-de-credito-terao-novas-regras-partir-de-janeiro",
+   "source": "Agência Brasil",
+   "publishedAt": "2027-01-01T15:01:00.000Z",
    "categoryId": "economia",
    "alsoIn": []
   },
   {
-   "id": "273f9c807120cf53",
-   "title": "Governo anuncia R$ 100 milhões para combate a queimadas no Pará",
-   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-anuncia-r-100-milhoes-para-combate-incendios-florestais-no-para",
+   "id": "db10a74f2937885b",
+   "title": "Gaúchos pedalam 2 mil km do RS ao DF para acompanhar a posse de Lula",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2027-01/gauchos-pedalam-2-mil-km-do-rs-ao-df-para-acompanhar-posse-de-lula",
    "source": "Agência Brasil",
-   "publishedAt": "2026-12-31T16:08:00.000Z",
+   "publishedAt": "2027-01-01T15:00:00.000Z",
    "alsoIn": []
   },
   {
-   "id": "fd7680fa730072b5",
-   "title": "Sul do país terá maiores volumes de chuva até 4 de janeiro",
-   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sul-do-pais-tera-maiores-volumes-de-chuva-ate-4-de-janeiro",
+   "id": "7967456e01bb7a68",
+   "title": "Réveillon no Rio de Janeiro reúne 5 milhões de pessoas em orla",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/reveillon-no-rio-de-janeiro-reune-5-milhoes-de-pessoas-em-festas-pela",
    "source": "Agência Brasil",
-   "publishedAt": "2026-12-31T15:51:00.000Z",
+   "publishedAt": "2027-01-01T14:57:00.000Z",
+   "alsoIn": []
+  },
+  {
+   "id": "127d84121e594868",
+   "title": "Confira os números sorteados na Mega da Virada",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/confira-os-numeros-sorteados-na-mega-da-virada",
+   "source": "Agência Brasil",
+   "publishedAt": "2027-01-01T14:25:00.000Z",
+   "alsoIn": []
+  },
+  {
+   "id": "5c018905a6e0d370",
+   "title": "Salário mínimo de R$ 1.743 passa a valer nesta sexta",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta",
+   "source": "Agência Brasil",
+   "publishedAt": "2027-01-01T14:17:00.000Z",
+   "categoryId": "economia",
+   "alsoIn": []
+  },
+  {
+   "id": "374e4579afe64f1f",
+   "title": "TV Brasil exibe nesta sexta especial Pôr do Som, com Daniela Mercury",
+   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-exibe-nesta-sexta-especial-por-do-som-com-daniela-mercury",
+   "source": "Agência Brasil",
+   "publishedAt": "2027-01-01T13:53:00.000Z",
+   "categoryId": "arte-cultura",
+   "alsoIn": []
+  },
+  {
+   "id": "a5fd3cc651629535",
+   "title": "Salário-paternidade pode ser pedido a partir desta sexta; entenda",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-paternidade-pode-ser-pedido-partir-desta-sexta-entenda",
+   "source": "Agência Brasil",
+   "publishedAt": "2027-01-01T13:00:00.000Z",
+   "categoryId": "economia",
+   "alsoIn": []
+  },
+  {
+   "id": "5ea29b902b47512a",
+   "title": "Pacote fiscal: veja mudanças que começam a valer nesta sexta-feira",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-veja-mudancas-que-comecam-valer-nesta-sexta-feira",
+   "source": "Agência Brasil",
+   "publishedAt": "2027-01-01T12:31:00.000Z",
+   "categoryId": "economia",
+   "alsoIn": []
+  },
+  {
+   "id": "3881cca5a86c067b",
+   "title": "No Conselho de Segurança, Portugal promoverá diálogo e parcerias",
+   "url": "https://news.un.org/feed/view/pt/story/2027/01/1855295",
+   "source": "ONU News",
+   "publishedAt": "2027-01-01T12:00:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "77de732b1c573522",
+   "title": "Anac prorroga prazo para obras no Aeroporto de Fernando de Noronha",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/anac-prorroga-prazo-para-obras-no-aeroporto-de-fernando-de-noronha",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-31T19:44:00.000Z",
+   "categoryId": "economia",
+   "alsoIn": []
+  },
+  {
+   "id": "e4927cd8c436df3c",
+   "title": "Prazo para exigência de biometria em benefícios sociais é ampliado",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-exigencia-de-biometria-em-beneficios-sociais-e-ampliado",
+   "source": "Agência Brasil",
+   "publishedAt": "2026-12-31T18:47:00.000Z",
+   "categoryId": "economia",
    "alsoIn": []
   },
   {
@@ -37,31 +124,6 @@
    "alsoIn": []
   },
   {
-   "id": "17f75922d1ec6684",
-   "title": "Chuvas no RS causam duas mortes e deixam 16 feridos",
-   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/chuvas-no-rio-grande-do-sul-causam-duas-mortes-e-deixam-16-feridos",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-31T15:06:00.000Z",
-   "alsoIn": []
-  },
-  {
-   "id": "cf95f8ba2da8b091",
-   "title": "Desoneração da gasolina é prorrogada até 31 de janeiro, com novo valor",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-31T14:52:00.000Z",
-   "categoryId": "economia",
-   "alsoIn": []
-  },
-  {
-   "id": "4a90317200c89e51",
-   "title": "Covid-19: crianças e idosos concentram 74% das hospitalizações",
-   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-criancas-e-idosos-concentram-74-das-hospitalizacoes",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-31T14:49:00.000Z",
-   "alsoIn": []
-  },
-  {
    "id": "79455b5f11e198f5",
    "title": "Mega da Virada: por que apostamos mesmo sabendo que a chance é tão pequena?",
    "url": "https://theconversation.com/mega-da-virada-por-que-apostamos-mesmo-sabendo-que-a-chance-e-tao-pequena-299704",
@@ -71,29 +133,30 @@
    "alsoIn": []
   },
   {
-   "id": "9377231591dcfd00",
-   "title": "CMN reduz juros para parte de famílias do Minha Casa, Minha Vida",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-reduz-juros-para-parte-de-familias-do-minha-casa-minha-vida",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-31T14:22:00.000Z",
-   "categoryId": "economia",
-   "alsoIn": []
-  },
-  {
-   "id": "f82b9522be063977",
-   "title": "Quilombolas compartilham saberes sobre dinheiro e defesa de direitos",
-   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/quilombolas-compartilham-saberes-sobre-dinheiro-defesa-de-direitos",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-31T13:30:00.000Z",
-   "alsoIn": []
-  },
-  {
    "id": "2de8e2c1e9d8d6ee",
    "title": "“Foi minha melhor São Silvestre”, diz brasileira Núbia de Oliveira",
    "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/foi-minha-melhor-sao-silvestre-diz-brasileira-nubia-de-oliveira",
    "source": "Agência Brasil",
    "publishedAt": "2026-12-31T13:01:00.000Z",
    "categoryId": "esportes",
+   "alsoIn": []
+  },
+  {
+   "id": "ca8735837e450d7a",
+   "title": "ONU News divulga lista das 10 matérias e 5 vídeos mais acessados em 2026",
+   "url": "https://news.un.org/feed/view/pt/story/2026/12/1855293",
+   "source": "ONU News",
+   "publishedAt": "2026-12-31T12:00:00.000Z",
+   "categoryId": "geopolitica",
+   "alsoIn": []
+  },
+  {
+   "id": "19e336887980d9cc",
+   "title": "Chefe da ONU horrorizado com ataque à igreja em Moçambique",
+   "url": "https://news.un.org/feed/view/pt/story/2026/12/1855290",
+   "source": "ONU News",
+   "publishedAt": "2026-12-31T12:00:00.000Z",
+   "categoryId": "geopolitica",
    "alsoIn": []
   },
   {
@@ -118,15 +181,6 @@
    "id": "0a2cbe3076b0853f",
    "title": "Jovem brasileiro compartilha experiências em encontro de Embaixadores da Paz",
    "url": "https://news.un.org/feed/view/pt/story/2026/12/1855285",
-   "source": "ONU News",
-   "publishedAt": "2026-12-31T12:00:00.000Z",
-   "categoryId": "geopolitica",
-   "alsoIn": []
-  },
-  {
-   "id": "6344b5cd4bdbe1f0",
-   "title": "Comércio internacional de produtos florestais atinge US$ 489 bilhões",
-   "url": "https://news.un.org/feed/view/pt/story/2026/12/1855282",
    "source": "ONU News",
    "publishedAt": "2026-12-31T12:00:00.000Z",
    "categoryId": "geopolitica",
@@ -169,15 +223,6 @@
    "alsoIn": []
   },
   {
-   "id": "5d0733192d5cba56",
-   "title": "Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-alerta-que-tarifa-de-10-sobre-aeronaves-prejudica-eua",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-31T00:22:00.000Z",
-   "categoryId": "economia",
-   "alsoIn": []
-  },
-  {
    "id": "607bff268e884dd6",
    "title": "Polícia Civil e MPRJ investigam naufrágio com quatro mortes em Búzios",
    "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/policia-civil-e-mprj-investigam-naufragio-com-quatro-mortes-em-buzios",
@@ -193,15 +238,6 @@
    "source": "Agência Brasil",
    "publishedAt": "2026-12-30T23:19:00.000Z",
    "categoryId": "arte-cultura",
-   "alsoIn": []
-  },
-  {
-   "id": "d6c7af23e86a6b37",
-   "title": "Nova MP não vale para Mega da Virada e prêmio continua em R$ 1 bilhão",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-mp-nao-vale-para-mega-da-virada-e-premio-continua-em-r-1-bilhao",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-30T22:51:00.000Z",
-   "categoryId": "economia",
    "alsoIn": []
   },
   {
@@ -247,15 +283,6 @@
    "source": "Agência Câmara",
    "publishedAt": "2026-12-30T21:18:00.000Z",
    "categoryId": "politica-sociedade",
-   "alsoIn": []
-  },
-  {
-   "id": "d8abca5a818d9a74",
-   "title": "Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-30T20:25:00.000Z",
-   "categoryId": "economia",
    "alsoIn": []
   },
   {
@@ -322,24 +349,6 @@
    "alsoIn": []
   },
   {
-   "id": "e782983f77892fd0",
-   "title": "Moçambique deve reforçar segurança após ataques a cristãos no país",
-   "url": "https://news.un.org/feed/view/pt/story/2026/12/1855280",
-   "source": "ONU News",
-   "publishedAt": "2026-12-30T12:00:00.000Z",
-   "categoryId": "geopolitica",
-   "alsoIn": []
-  },
-  {
-   "id": "6836a6103c8d73ef",
-   "title": "Haiti rumo a 2027: segurança \"tem melhoras\", mas paz ainda não está garantida",
-   "url": "https://news.un.org/feed/view/pt/story/2026/12/1855278",
-   "source": "ONU News",
-   "publishedAt": "2026-12-30T12:00:00.000Z",
-   "categoryId": "geopolitica",
-   "alsoIn": []
-  },
-  {
    "id": "2b87e9411b74a7e1",
    "title": "Lula telefona para presidente de Cuba e presta solidariedade",
    "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-telefona-para-presidente-de-cuba-e-presta-solidariedade",
@@ -347,58 +356,49 @@
    "publishedAt": "2026-12-30T00:17:00.000Z",
    "categoryId": "geopolitica",
    "alsoIn": []
-  },
-  {
-   "id": "1fb436aacdef567f",
-   "title": "Justificativa dos EUA para atacar Cuba é ficção, diz Brasil na ONU",
-   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/justificativa-dos-eua-para-atacar-cuba-e-ficcao-diz-brasil-na-onu",
-   "source": "Agência Brasil",
-   "publishedAt": "2026-12-29T21:39:00.000Z",
-   "categoryId": "geopolitica",
-   "alsoIn": []
   }
  ],
  "trends": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "method": "Páginas da Wikipédia em português lidas pelo menos 3 vezes mais que na média dos 7 dias anteriores. Mede curiosidade, não importância.",
   "source": "Wikimedia, estatísticas públicas de acesso",
   "sourceUrl": "https://pageviews.wmcloud.org/topviews/?project=pt.wikipedia.org",
   "items": [
    {
-    "title": "Diógenes (futebolista)",
-    "url": "https://pt.wikipedia.org/wiki/Di%C3%B3genes_(futebolista)",
-    "views": 15086,
-    "ratio": 50.3
-   },
-   {
-    "title": "Marcel van Hattem",
-    "url": "https://pt.wikipedia.org/wiki/Marcel_van_Hattem",
-    "views": 6715,
-    "ratio": 22.4
-   },
-   {
-    "title": "Santos Futebol Clube",
-    "url": "https://pt.wikipedia.org/wiki/Santos_Futebol_Clube",
-    "views": 3301,
-    "ratio": 6.4
+    "title": "António Damásio",
+    "url": "https://pt.wikipedia.org/wiki/Ant%C3%B3nio_Dam%C3%A1sio",
+    "views": 7807,
+    "ratio": 26
    },
    {
     "title": "Jorge Viana",
     "url": "https://pt.wikipedia.org/wiki/Jorge_Viana",
-    "views": 2754,
-    "ratio": 9.2
+    "views": 7064,
+    "ratio": 13.4
    },
    {
-    "title": "Ana Carolina Dias",
-    "url": "https://pt.wikipedia.org/wiki/Ana_Carolina_Dias",
-    "views": 2646,
-    "ratio": 8.8
+    "title": "Argentina",
+    "url": "https://pt.wikipedia.org/wiki/Argentina",
+    "views": 6577,
+    "ratio": 16.1
    },
    {
-    "title": "Armação dos Búzios",
-    "url": "https://pt.wikipedia.org/wiki/Arma%C3%A7%C3%A3o_dos_B%C3%BAzios",
-    "views": 2334,
-    "ratio": 7.8
+    "title": "Diógenes (futebolista)",
+    "url": "https://pt.wikipedia.org/wiki/Di%C3%B3genes_(futebolista)",
+    "views": 6576,
+    "ratio": 3.1
+   },
+   {
+    "title": "Buenos Aires",
+    "url": "https://pt.wikipedia.org/wiki/Buenos_Aires",
+    "views": 6363,
+    "ratio": 21.2
+   },
+   {
+    "title": "Rafael Fonteles",
+    "url": "https://pt.wikipedia.org/wiki/Rafael_Fonteles",
+    "views": 5912,
+    "ratio": 16.2
    }
   ]
  },
